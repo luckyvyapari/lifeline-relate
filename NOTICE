@@ -1,0 +1,5 @@
+Lifeline
+Map data: (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+data/ is an extract of that database for the area 9.25-9.45N, 76.45-76.70E (queried via a public Overpass API mirror).
+Relate is (c) Neo4j, Inc., Apache License 2.0. https://github.com/relatedb/relate

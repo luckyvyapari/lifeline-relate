@@ -1,0 +1,5228 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-11T20:26:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 245583686,
+  "lat": 9.2844934,
+  "lon": 76.4562679,
+  "tags": {
+    "name": "Haripad",
+    "name:ar": "هاريباد",
+    "name:hi": "हरिप्पाड",
+    "name:kn": "ಹರಿಪ್ಪಾಡ್",
+    "name:ml": "ഹരിപ്പാട്",
+    "name:ta": "ஹரிப்பாடு",
+    "place": "town",
+    "population": "10000",
+    "postal_code": "690514",
+    "wikidata": "Q500806",
+    "wikimedia_commons": "Category:Haripad",
+    "wikipedia": "en:Haripad"
+  }
+},
+{
+  "type": "node",
+  "id": 307508617,
+  "lat": 9.4020713,
+  "lon": 76.6677200,
+  "tags": {
+    "name": "Vennikulam",
+    "name:ml": "വെണ്ണികുളം",
+    "place": "village",
+    "postal_code": "689544",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q30621481",
+    "wikipedia": "en:Vennikulam"
+  }
+},
+{
+  "type": "node",
+  "id": 307511109,
+  "lat": 9.3639990,
+  "lon": 76.5925769,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Thirumoolapuram",
+    "addr:postcode": "689115",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Aravind Ayurvedic Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 418995475,
+  "lat": 9.4465151,
+  "lon": 76.5403096,
+  "tags": {
+    "alt_name": "Changanasseri",
+    "alt_name:ta": "சங்கனாச்சேரி",
+    "name": "Changanassery",
+    "name:ar": "شانجاناشري",
+    "name:en": "Changanassery",
+    "name:kn": "ಚಙ್ಙನಾಶ್ಶೇರಿ",
+    "name:ml": "ചങ്ങനാശ്ശേരി",
+    "name:ta": "சங்ஙனாஸ்ஸேரி",
+    "place": "town",
+    "wikidata": "Q889300",
+    "wikipedia": "en:Changanassery"
+  }
+},
+{
+  "type": "node",
+  "id": 425164768,
+  "lat": 9.4246528,
+  "lon": 76.5849735,
+  "tags": {
+    "alt_name": "Paippadu;Paippad",
+    "name": "Paipad",
+    "name:ml": "പായിപ്പാട്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 425164777,
+  "lat": 9.4349643,
+  "lon": 76.6103113,
+  "tags": {
+    "name": "Kunnamthanam",
+    "name:en": "Kunnamthanam",
+    "name:ml": "കുന്നന്താനം",
+    "place": "village",
+    "postal_code": "689581",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6444918",
+    "wikipedia": "en:Kunnamthanam"
+  }
+},
+{
+  "type": "node",
+  "id": 425248530,
+  "lat": 9.4058829,
+  "lon": 76.6093008,
+  "tags": {
+    "name": "Kaniyanpara",
+    "name:ml": "കണിയാൻപാറ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 425248537,
+  "lat": 9.3861307,
+  "lon": 76.6064537,
+  "tags": {
+    "is_in": "Kaviyoor",
+    "name": "Manackachira",
+    "name:ml": "മനക്കച്ചിറ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 594863825,
+  "lat": 9.4333100,
+  "lon": 76.4665600,
+  "tags": {
+    "name": "Ramankari",
+    "name:ml": "രാമങ്കരി",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 622250802,
+  "lat": 9.3852283,
+  "lon": 76.6153372,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Thottabhagam Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 622251014,
+  "lat": 9.3847784,
+  "lon": 76.6150126,
+  "tags": {
+    "is_in": "Kaviyoor",
+    "name": "Thottabhagam",
+    "name:ml": "തോട്ടഭാഗം",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 622251551,
+  "lat": 9.4198370,
+  "lon": 76.5980627,
+  "tags": {
+    "name": "Anjilithanam",
+    "name:ml": "ആഞ്ഞിലിത്താനം",
+    "place": "suburb",
+    "postal_code": "689582",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 1682779066,
+  "lat": 9.3178608,
+  "lon": 76.6139049,
+  "tags": {
+    "name": "Chengannur",
+    "name:ar": "تشنجننور",
+    "name:hi": "चेंगन्नूर",
+    "name:kn": "ಚೆಂಗನ್ನೂರು",
+    "name:ml": "ചെങ്ങന്നൂര്‍",
+    "name:ru": "Ченганнур",
+    "name:ta": "செங்கன்னூர்",
+    "name:te": "చెంగన్నూరు",
+    "place": "town",
+    "wikidata": "Q888384",
+    "wikimedia_commons": "Category:Chengannur",
+    "wikipedia": "en:Chengannur"
+  }
+},
+{
+  "type": "node",
+  "id": 1682779068,
+  "lat": 9.3867448,
+  "lon": 76.5762652,
+  "tags": {
+    "name": "Thiruvalla",
+    "name:ar": "تيرووللا",
+    "name:hi": "तिरुवल्ला",
+    "name:kn": "ತಿರುವಲ್ಲ",
+    "name:ml": "തിരുവല്ല",
+    "name:ru": "Тирувалла",
+    "name:ta": "திருவல்லா",
+    "name:te": "తిరువల్ల",
+    "place": "town",
+    "postal_code": "689101",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q2336443",
+    "wikipedia": "en:Thiruvalla"
+  }
+},
+{
+  "type": "node",
+  "id": 1862573525,
+  "lat": 9.3685345,
+  "lon": 76.5147535,
+  "tags": {
+    "name": "Neeretupuram",
+    "name:ml": "നീരേറ്റുപുറം",
+    "place": "village",
+    "wikidata": "Q6986936",
+    "wikipedia": "en:Neerattupuram"
+  }
+},
+{
+  "type": "node",
+  "id": 1952475733,
+  "lat": 9.3554110,
+  "lon": 76.6760396,
+  "tags": {
+    "name": "Pullad",
+    "name:ml": "പുല്ലാട്",
+    "place": "village",
+    "postal_code": "689548",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13479856",
+    "wikipedia": "en:Pullad"
+  }
+},
+{
+  "type": "node",
+  "id": 2497048978,
+  "lat": 9.2504893,
+  "lon": 76.5402433,
+  "tags": {
+    "name": "Mavelikkara",
+    "name:ar": "ماويليكرا",
+    "name:bn": "মাবেলিক্কর",
+    "name:hi": "मावेलिक्कारा",
+    "name:kn": "ಮಾವೇಲಿಕ್ಕರ",
+    "name:ml": "മാവേലിക്കര",
+    "name:mr": "मावेलीक्करा",
+    "name:or": "ମାବେଲିକ୍କାରା",
+    "name:pl": "Mavelikara",
+    "name:ru": "Мавеликкара",
+    "name:ta": "மாவேலிக்கரை",
+    "name:te": "మావెలిక్కర",
+    "name:ur": "ماویلی کرا",
+    "name:zh": "马韦利克卡拉",
+    "place": "town",
+    "postal_code": "690101",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q2283384",
+    "wikipedia": "en:Mavelikkara"
+  }
+},
+{
+  "type": "node",
+  "id": 2555411615,
+  "lat": 9.3682137,
+  "lon": 76.4785290,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Edathua",
+    "addr:postcode": "689573",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Maha Jubilee Memorial Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 2630015280,
+  "lat": 9.2562701,
+  "lon": 76.4642233,
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2728196027,
+  "lat": 9.3829181,
+  "lon": 76.6408905,
+  "tags": {
+    "name": "Eraviperoor",
+    "name:ml": "ഇരവിപേരൂർ",
+    "place": "village",
+    "postal_code": "689542",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 2728196042,
+  "lat": 9.3394410,
+  "lon": 76.6978518,
+  "tags": {
+    "name": "Maramon",
+    "name:ml": "മാരാമണ്‍",
+    "name:ta": "மாராமன்",
+    "place": "village",
+    "postal_code": "689549",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6754750",
+    "wikimedia_commons": "Category:Maramon",
+    "wikipedia": "en:Maramon"
+  }
+},
+{
+  "type": "node",
+  "id": 2728196044,
+  "lat": 9.2812598,
+  "lon": 76.6549255,
+  "tags": {
+    "name": "Karakkad",
+    "name:ml": "കാരയ്ക്കാട്",
+    "place": "village",
+    "postal_code": "689504",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q56435698"
+  }
+},
+{
+  "type": "node",
+  "id": 2728196049,
+  "lat": 9.3408421,
+  "lon": 76.6925263,
+  "tags": {
+    "name": "Chettimukku",
+    "name:ml": "ചെട്ടിമുക്ക്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2905481028,
+  "lat": 9.4381446,
+  "lon": 76.5442466,
+  "tags": {
+    "comment": "May not be the exact location",
+    "junction": "yes",
+    "name": "Perunna",
+    "name:en": "Perunna",
+    "name:ml": "പെരുന്ന",
+    "place": "suburb",
+    "postal_code": "686102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7171106",
+    "wikipedia": "en:Perunna"
+  }
+},
+{
+  "type": "node",
+  "id": 2908540336,
+  "lat": 9.2513897,
+  "lon": 76.5214803,
+  "tags": {
+    "name": "Thattarambalam",
+    "name:ml": "തട്ടാരമ്പലം",
+    "place": "village",
+    "postal_code": "690103",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 2908786364,
+  "lat": 9.3174015,
+  "lon": 76.5338634,
+  "tags": {
+    "name": "Mannar",
+    "name:ml": "മാന്നാർ",
+    "place": "village",
+    "postal_code": "689622",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13564556",
+    "wikipedia": "en:Mannar, Alappuzha"
+  }
+},
+{
+  "type": "node",
+  "id": 2908799242,
+  "lat": 9.3274911,
+  "lon": 76.5383899,
+  "tags": {
+    "name": "Parumala",
+    "name:hi": "परुमला",
+    "name:ml": "പരുമല",
+    "name:ta": "பருமலை",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2917322139,
+  "lat": 9.4459505,
+  "lon": 76.6553440,
+  "tags": {
+    "name": "Mallappally",
+    "name:ml": "മല്ലപ്പള്ളി",
+    "name:ta": "மல்லப்பள்ளி",
+    "place": "town",
+    "wikidata": "Q6744066",
+    "wikimedia_commons": "Category:Mallapally",
+    "wikipedia": "en:Mallapally"
+  }
+},
+{
+  "type": "node",
+  "id": 2917426371,
+  "lat": 9.2532380,
+  "lon": 76.5454917,
+  "tags": {
+    "name": "Puthiyacavu",
+    "name:ml": "പുതിയകാവ്",
+    "place": "suburb",
+    "postal_code": "690102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 2918264646,
+  "lat": 9.3270906,
+  "lon": 76.6579026,
+  "tags": {
+    "name": "Malakkara",
+    "name:ml": "മലക്കര",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3555653071,
+  "lat": 9.4390911,
+  "lon": 76.5437928,
+  "tags": {
+    "addr:city": "changanacherry",
+    "addr:postcode": "686102",
+    "addr:street": "MC Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "NSS Medical Mission Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5206868906,
+  "lat": 9.3779834,
+  "lon": 76.5671001,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "optometrist",
+    "name": "Eye Specialist",
+    "time": "4.00 Pm-6.30 Pm"
+  }
+},
+{
+  "type": "node",
+  "id": 5206868907,
+  "lat": 9.3779648,
+  "lon": 76.5670598,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Civil Surgon"
+  }
+},
+{
+  "type": "node",
+  "id": 5206868908,
+  "lat": 9.3776711,
+  "lon": 76.5669579,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "ENT Specialist"
+  }
+},
+{
+  "type": "node",
+  "id": 5206868909,
+  "lat": 9.3771716,
+  "lon": 76.5661634,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Physician",
+    "time": "Evening"
+  }
+},
+{
+  "type": "node",
+  "id": 5206868910,
+  "lat": 9.3772560,
+  "lon": 76.5661808,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Orthopedic",
+    "time": "Evening"
+  }
+},
+{
+  "type": "node",
+  "id": 5886311489,
+  "lat": 9.3890006,
+  "lon": 76.4949820,
+  "tags": {
+    "name": "Arthisserry",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5919903059,
+  "lat": 9.3802885,
+  "lon": 76.5715741,
+  "tags": {
+    "addr:city": "Thiruvalla",
+    "addr:housenumber": "Near DYSP Office",
+    "addr:postcode": "689101",
+    "addr:street": "Kulakkad Road",
+    "amenity": "clinic",
+    "email": "drmathewvinod@gmail.com",
+    "healthcare": "dentist",
+    "healthcare:speciality": "general;RCT;crown_bridge;implants;cosmetic_dental_treatments;surgical_treatments;smile_designs;orthodontic_treatments;invicible_aligners;teeth_whitening;full_mouth_rehabilitations;preventive_treatments",
+    "name": "Mulamoottil Dental Clinic",
+    "opening_hours": "Mo-Sa 14:30-19:00",
+    "operator": "Dr Vinod Mathew Mulamoottil",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+91-9447219903",
+    "start_date": "1995",
+    "website": "http://www.dentalmulamoottil.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6296945260,
+  "lat": 9.2510843,
+  "lon": 76.4511182,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Chingoli Ayurveda Hospital And Research Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6950309040,
+  "lat": 9.4247684,
+  "lon": 76.5610439,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Nalukody P. O. , Changanassery",
+    "addr:postcode": "686548",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare:speciality": "general;ophthalmology;urology;gynaecology;paediatrics;dermatology;orthopaedics;covid19;vaccination",
+    "name": "St. Ritas Hospital",
+    "operator": "24*7",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6950451343,
+  "lat": 9.2592241,
+  "lon": 76.5961701,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Alacode, Kollakadavu P.O., Cheriyanadu, Chengannur",
+    "addr:postcode": "690509",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjivani Multi-Speciality Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6950565346,
+  "lat": 9.3834711,
+  "lon": 76.5739265,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Thiruvalla, Alappuzha",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Mary Queens Mission Hospital, Pathanamthitta",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6951073228,
+  "lat": 9.2781277,
+  "lon": 76.4601365,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "North Of Town Hall, Haripad",
+    "addr:postcode": "690514",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Chaithanya Eye Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6954043473,
+  "lat": 9.3845084,
+  "lon": 76.5771022,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "International Complex, Tiruvilla",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Eye Microsurgery and Laser Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6957131525,
+  "lat": 9.3627948,
+  "lon": 76.4530474,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "A. C Road",
+    "addr:postcode": "689573",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Lourdes Hospital, Alappuzha",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6957195092,
+  "lat": 9.2511194,
+  "lon": 76.5274398,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Kandiyoor, Mavelikara",
+    "addr:postcode": "690103",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Sreekantapuram Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://skphospital.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6957448257,
+  "lat": 9.3836418,
+  "lon": 76.6443975,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Kottathur, Eraviteroor",
+    "addr:postcode": "689542",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Kottakkattu Medicare Hospital",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6965728797,
+  "lat": 9.3422959,
+  "lon": 76.5341829,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Niranam ( P O)",
+    "addr:postcode": "689621",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "fax": "+91 469 2710427",
+    "healthcare": "clinic",
+    "name": "S N Nursing Home",
+    "phone": "+91 469 2610234",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6966379104,
+  "lat": 9.3259274,
+  "lon": 76.6220614,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Pambatheeram, Puthencavu P.O., Chenganuur",
+    "addr:postcode": "689123",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pambatheeram Ayurvedic Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://pambatheeram.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 7168846321,
+  "lat": 9.3978158,
+  "lon": 76.5791647,
+  "tags": {
+    "amenity": "hospital",
+    "description": "Government Homeo Hospital Thiruvalla",
+    "healthcare": "hospital",
+    "name": "Government Homeo Hospital Thiruvalla"
+  }
+},
+{
+  "type": "node",
+  "id": 7193311863,
+  "lat": 9.3859136,
+  "lon": 76.5779984,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7210879749,
+  "lat": 9.3048300,
+  "lon": 76.6353629,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Mulakuza, Chengannur",
+    "addr:postcode": "689505",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "contact:phone": "+91-479-2463000",
+    "healthcare": "hospital",
+    "name": "Century Hospital",
+    "source": "OpenGovernmentData",
+    "website": "http://centuryhospital.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 7333017825,
+  "lat": 9.4437650,
+  "lon": 76.6150454,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Gov ayurveda Dispensary"
+  }
+},
+{
+  "type": "node",
+  "id": 7340257347,
+  "lat": 9.3714085,
+  "lon": 76.6558072,
+  "tags": {
+    "addr:housenumber": "Vellikkara, Kumbanad, Pathanamthitta, Kerala 689547",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fellowship Mission Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7343301345,
+  "lat": 9.3341456,
+  "lon": 76.6530956,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7366411087,
+  "lat": 9.3871670,
+  "lon": 76.5783815,
+  "tags": {
+    "addr:city": "Thiruvalla",
+    "addr:postcode": "689101",
+    "addr:street": "Thiruvalla - Kumbazha road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Eye Micro Surgery & Laser Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 7452771944,
+  "lat": 9.4054144,
+  "lon": 76.6960113,
+  "tags": {
+    "addr:city": "vennikulam",
+    "addr:postcode": "689544",
+    "addr:street": "Valakuzhy",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7460509415,
+  "lat": 9.2977753,
+  "lon": 76.6868261,
+  "tags": {
+    "name": "Kidangannur",
+    "name:ml": "കിടങ്ങന്നൂർ",
+    "place": "village",
+    "postal_code": "689514",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 7463788136,
+  "lat": 9.4428500,
+  "lon": 76.5453272,
+  "tags": {
+    "addr:city": "Perunna, Changanacherry",
+    "addr:postcode": "686101",
+    "addr:street": "KSRTC Bus Stand Perunna",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Santhigiri Ayurveda And Sidha Vaidhyasala"
+  }
+},
+{
+  "type": "node",
+  "id": 7464548385,
+  "lat": 9.2875754,
+  "lon": 76.5245847,
+  "tags": {
+    "addr:city": "chennithala",
+    "addr:postcode": "690105",
+    "addr:street": "thattarambalam-mannar rd.",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "govt.ayurvedic hospital branch"
+  }
+},
+{
+  "type": "node",
+  "id": 7465540883,
+  "lat": 9.4398009,
+  "lon": 76.5401004,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "PMH Chanaganacherry"
+  }
+},
+{
+  "type": "node",
+  "id": 7466365058,
+  "lat": 9.4474682,
+  "lon": 76.5983632,
+  "tags": {
+    "addr:postcode": "689581",
+    "addr:street": "Manthanam",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr athira's Medicare Family Health Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7466543397,
+  "lat": 9.4302124,
+  "lon": 76.5927081,
+  "tags": {
+    "addr:street": "Kunnnamthanam",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sree Bhadra Homoeo Clinic",
+    "opening_hours:covid19": "off"
+  }
+},
+{
+  "type": "node",
+  "id": 7467043878,
+  "lat": 9.3830495,
+  "lon": 76.6433007,
+  "tags": {
+    "addr:city": "Eraviperoor",
+    "addr:postcode": "689542",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "St. Marys Mission Hospital Eraviperoor"
+  }
+},
+{
+  "type": "node",
+  "id": 7467329798,
+  "lat": 9.4299513,
+  "lon": 76.5680350,
+  "tags": {
+    "addr:city": "Changanacherry",
+    "addr:postcode": "686548",
+    "addr:street": "kilimala",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sadiya homeo clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7467972956,
+  "lat": 9.4382454,
+  "lon": 76.5684154,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "ayurveda clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7468151743,
+  "lat": 9.4369970,
+  "lon": 76.5400109,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr.R S Roy Amritha Ayurveda Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 7469404146,
+  "lat": 9.2533889,
+  "lon": 76.5441930,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "homeopathy"
+  }
+},
+{
+  "type": "node",
+  "id": 7469454890,
+  "lat": 9.2563968,
+  "lon": 76.5526302,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "speech therapy centre"
+  }
+},
+{
+  "type": "node",
+  "id": 7469474492,
+  "lat": 9.3780923,
+  "lon": 76.5656338,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "homeopathy clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7470343861,
+  "lat": 9.3787973,
+  "lon": 76.5688656,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "paid ward"
+  }
+},
+{
+  "type": "node",
+  "id": 7477888917,
+  "lat": 9.3264202,
+  "lon": 76.5732287,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Commuity Health Centre Pandanadu",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "phone": "+91-479 2466678",
+    "ref": "1274"
+  }
+},
+{
+  "type": "node",
+  "id": 7477932543,
+  "lat": 9.3129830,
+  "lon": 76.5325707,
+  "tags": {
+    "amenity": "hospital",
+    "email": "molcmannar@gmail.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Mannar",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "phone": "+91-479 2313920"
+  }
+},
+{
+  "type": "node",
+  "id": 7480338616,
+  "lat": 9.3793096,
+  "lon": 76.5761553,
+  "tags": {
+    "amenity": "hospital",
+    "description": "Vasan Eye Care Hospital",
+    "healthcare": "hospital",
+    "name": "Vasan Eye Care Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7480551249,
+  "lat": 9.4312923,
+  "lon": 76.5890546,
+  "tags": {
+    "amenity": "clinic",
+    "description": "Ayurvedic Dispensary",
+    "healthcare": "clinic",
+    "name": "Ayurvedic Dispensary"
+  }
+},
+{
+  "type": "node",
+  "id": 7482414753,
+  "lat": 9.4451139,
+  "lon": 76.5415570,
+  "tags": {
+    "addr:city": "changanacherry, Kottayam",
+    "addr:postcode": "686101",
+    "addr:street": "MC Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Samaritan Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 7485511255,
+  "lat": 9.3650487,
+  "lon": 76.4773317,
+  "tags": {
+    "amenity": "hospital",
+    "email": "chcedathua@gmail.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Chc Edathuva",
+    "operator": "04772210750",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 7488886308,
+  "lat": 9.3251314,
+  "lon": 76.4609577,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Veeyapuram Primary Health Centre",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "phone": "+91-4792318533"
+  }
+},
+{
+  "type": "node",
+  "id": 7502868777,
+  "lat": 9.2781262,
+  "lon": 76.4600772,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7506826069,
+  "lat": 9.2803801,
+  "lon": 76.5258901,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7508548254,
+  "lat": 9.4337878,
+  "lon": 76.6269595,
+  "tags": {
+    "addr:city": "Mallappally",
+    "addr:street": "Thiruvalla- Mallapally Road",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sastha Medical Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7509535471,
+  "lat": 9.2510377,
+  "lon": 76.4509748,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 7517790178,
+  "lat": 9.3425922,
+  "lon": 76.5351039,
+  "tags": {
+    "name": "Kadapra",
+    "name:ml": "കടപ്ര",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7518925972,
+  "lat": 9.2920509,
+  "lon": 76.6474603,
+  "tags": {
+    "name": "Mulakuzha",
+    "name:ml": "മുളക്കുഴ",
+    "place": "village",
+    "postal_code": "689505",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15260201",
+    "wikipedia": "en:Mulakuzha"
+  }
+},
+{
+  "type": "node",
+  "id": 7611799947,
+  "lat": 9.2743342,
+  "lon": 76.6932679,
+  "tags": {
+    "name": "Mezhuveli",
+    "name:ml": "മെഴുവേലി",
+    "place": "village",
+    "wikidata": "Q15253284",
+    "wikipedia": "en:Mezhuveli"
+  }
+},
+{
+  "type": "node",
+  "id": 7615923488,
+  "lat": 9.2549515,
+  "lon": 76.5873341,
+  "tags": {
+    "name": "Kollakadavu",
+    "name:ml": "കൊല്ലക്കടവ്",
+    "place": "village",
+    "postal_code": "690509",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6427341",
+    "wikipedia": "en:Kollakadavu"
+  }
+},
+{
+  "type": "node",
+  "id": 7633227515,
+  "lat": 9.4221378,
+  "lon": 76.5626912,
+  "tags": {
+    "addr:city": "Nalukody",
+    "addr:postcode": "686548",
+    "addr:street": "thengana naalukodi",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "homeopathy",
+    "name": "Homeo clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161905,
+  "lat": 9.3025999,
+  "lon": 76.6264967,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Alappuzha",
+    "addr:postcode": "689122",
+    "addr:state": "Kerala",
+    "amenity": "doctors",
+    "name": "Dr. Benny's Dentistree",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161906,
+  "lat": 9.3074320,
+  "lon": 76.6234380,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Chengannur",
+    "addr:postcode": "689122",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Cherian Memorial St. Lukes Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161907,
+  "lat": 9.3086081,
+  "lon": 76.5484216,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Alappuzha",
+    "addr:postcode": "689622",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Dr.Sam Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161919,
+  "lat": 9.2932640,
+  "lon": 76.6492264,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Mulakuzha",
+    "addr:postcode": "689504",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Bhaskara Ayurvedha Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161920,
+  "lat": 9.2723220,
+  "lon": 76.4601764,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Nangiarkulangara",
+    "addr:postcode": "690514",
+    "addr:state": "Kerala",
+    "amenity": "doctors",
+    "name": "Dr. Majeed - Children's Specialist",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161937,
+  "lat": 9.3116247,
+  "lon": 76.6083757,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Chengannur",
+    "addr:postcode": "689121",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Diabetic Health Care Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161940,
+  "lat": 9.3376412,
+  "lon": 76.6011054,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Alappuzha",
+    "addr:postcode": "689124",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Msm Multispeciality Dental Clinic, kallissery",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161949,
+  "lat": 9.3249310,
+  "lon": 76.6161730,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Kizhakke Nada, Chengannur",
+    "addr:postcode": "689121",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Indukantham Ayurveda Hospital and Panchakarma Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161951,
+  "lat": 9.3487294,
+  "lon": 76.5950601,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Pravinkoodu, Mazhukeer",
+    "addr:postcode": "689106",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Government Homeopathy Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161954,
+  "lat": 9.3313585,
+  "lon": 76.5547331,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Parumala",
+    "addr:postcode": "689626",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Government Homeo Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161956,
+  "lat": 9.3075822,
+  "lon": 76.6233053,
+  "tags": {
+    "addr:city": "Chengannur",
+    "addr:district": "Alappuzha",
+    "addr:full": "Chengannur",
+    "addr:postcode": "689122",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "description": "Department of Oral and Maxillofacial Surgery",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "orthodontics;clinic;dentist",
+    "name": "Dental World",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161957,
+  "lat": 9.3164430,
+  "lon": 76.5344800,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Mannar",
+    "addr:postcode": "689622",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Ambalayam Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161961,
+  "lat": 9.3195434,
+  "lon": 76.6191255,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:postcode": "689121",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Kottakkal Arya Vaidya Sala",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161970,
+  "lat": 9.3055693,
+  "lon": 76.5624121,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Budhanoor",
+    "addr:postcode": "689624",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Ayush Public Health Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161971,
+  "lat": 9.4122040,
+  "lon": 76.4754570,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Mithrakari",
+    "addr:postcode": "689595",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center Muttar",
+    "ref": "1238",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161975,
+  "lat": 9.3123758,
+  "lon": 76.6354983,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Piralassery, Nikarumpuram, Mulakuzha",
+    "addr:postcode": "689122",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Pavanatma Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161977,
+  "lat": 9.4230670,
+  "lon": 76.4737070,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Chemboothra, Mampuzhakary",
+    "addr:postcode": "689595",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr.Philip's Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161980,
+  "lat": 9.3100276,
+  "lon": 76.5646828,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Budhanoor",
+    "addr:postcode": "689624",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161981,
+  "lat": 9.2910105,
+  "lon": 76.5526670,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Ennakkad - Ulunthy Road, Ennakkad",
+    "addr:postcode": "689624",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Mediwell Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161983,
+  "lat": 9.3660789,
+  "lon": 76.4806853,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Edathua, Kuttanad Taluk",
+    "addr:postcode": "689573",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Kariparampil Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161989,
+  "lat": 9.3733249,
+  "lon": 76.5096581,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Thalavady",
+    "addr:postcode": "689112",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Dr. Atma Gopi Memorial Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161990,
+  "lat": 9.4251591,
+  "lon": 76.4894555,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Kidangara",
+    "addr:postcode": "686102",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "description": "Community Health Centre",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Kurathikad",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730161994,
+  "lat": 9.2558926,
+  "lon": 76.4508107,
+  "tags": {
+    "addr:district": "Alappuzha",
+    "addr:full": "Danapady - Kayamkulam Road, Karthikapally",
+    "addr:postcode": "690516",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Government Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429687,
+  "lat": 9.3800531,
+  "lon": 76.5588898,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Anjalkutti Kavumbhagam, Thiruvalla",
+    "addr:postcode": "680301",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Ano Cure Speciality Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429693,
+  "lat": 9.3846970,
+  "lon": 76.5989040,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Tiruvalla - Vennikulam - Thadiyoor - Ranni Road, Panthalam, Manjadi",
+    "addr:postcode": "689105",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Karunya Medical Centre and Diabetic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429701,
+  "lat": 9.3644796,
+  "lon": 76.5849997,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Kollam -Theni Highway, Thirumoolapuram, Thiruvalla",
+    "addr:postcode": "689115",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Sanjivini Multi Speciality Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429709,
+  "lat": 9.3743835,
+  "lon": 76.6135965,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Eraviperoor",
+    "addr:postcode": "689542",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "St.Mary's Mission Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429724,
+  "lat": 9.4444167,
+  "lon": 76.6637352,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Mallappally",
+    "addr:postcode": "689584",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Nancy Homoeopathy Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429725,
+  "lat": 9.3789602,
+  "lon": 76.5876723,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Anjanam, Thymala, Manjadi Pathanamthitta, Thiruvalla",
+    "addr:postcode": "689105",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Sudarshanam Ayurveda Eye Hospital & Panchakarma Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429726,
+  "lat": 9.3896939,
+  "lon": 76.5716902,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Ramanchira",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Nakkada Mission Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429734,
+  "lat": 9.4456346,
+  "lon": 76.6645794,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Mallappally",
+    "addr:postcode": "689587",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rev. George Matthen Medical Mission Hospital",
+    "source": "Local Knowledge",
+    "wikidata": "Q48729714"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429735,
+  "lat": 9.2965613,
+  "lon": 76.6879772,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Aranmula - Pandalam Road, Kidangannoor",
+    "addr:postcode": "689514",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "S.H Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429738,
+  "lat": 9.3247384,
+  "lon": 76.6840648,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Aranmula",
+    "addr:postcode": "689533",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Excel Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429742,
+  "lat": 9.3783220,
+  "lon": 76.5681186,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Thiruvalla",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Rishi Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429743,
+  "lat": 9.3856306,
+  "lon": 76.6205491,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Eraviperoor",
+    "addr:postcode": "689541",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Vallamkulam Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429744,
+  "lat": 9.4025020,
+  "lon": 76.6677370,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Vennikulam",
+    "addr:postcode": "689544",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Kottattu Multispeciality Dental Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429745,
+  "lat": 9.4306383,
+  "lon": 76.6904559,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Parackathanam, Kottenkudy",
+    "addr:postcode": "689586",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Rev. W.C. Cherian Memorial Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7730429753,
+  "lat": 9.3807473,
+  "lon": 76.5581812,
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Thiruvalla",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "amenity": "doctors",
+    "name": "Dr.Kurian Oommen",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212382,
+  "lat": 9.4390089,
+  "lon": 76.5478009,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Mannam Road, Changanassery",
+    "addr:postcode": "686102",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Sree Sankara Ayurveda Vaidyashala",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212408,
+  "lat": 9.4462593,
+  "lon": 76.5390835,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Changanassery",
+    "addr:postcode": "686101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Christeena Eye Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212409,
+  "lat": 9.4434046,
+  "lon": 76.5386770,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Stadium Road, Changanassery",
+    "addr:postcode": "686101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Unnithan's Ayurveda Hospital and Research Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212414,
+  "lat": 9.4473148,
+  "lon": 76.5418552,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Changanassery - Vazhoor Road",
+    "addr:postcode": "686101",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "The Homoeopathic Multi Speciality Hospital & Research Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212416,
+  "lat": 9.4309248,
+  "lon": 76.5877619,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Thiruvalla - Mallappally Road, Paipad",
+    "addr:postcode": "689581",
+    "addr:state": "Kerala",
+    "amenity": "clinic",
+    "name": "Sree Bhadra Homoeo Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7733212429,
+  "lat": 9.4329244,
+  "lon": 76.5431334,
+  "tags": {
+    "addr:district": "Kottayam",
+    "addr:full": "Perunna, Changanassery, Perunna",
+    "addr:postcode": "686102",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "name": "Amba Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7734593968,
+  "lat": 9.2629449,
+  "lon": 76.4792309,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Government Homeopathy Dispensary"
+  }
+},
+{
+  "type": "node",
+  "id": 7741495113,
+  "lat": 9.2709695,
+  "lon": 76.4610678,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Vaidya Vrindavanam Ayurvedic Healthcare Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 7804833861,
+  "lat": 9.3268100,
+  "lon": 76.6856956,
+  "tags": {
+    "name": "Aranmula",
+    "name:hi": "आरन्मुला",
+    "name:ml": "ആറന്മുള",
+    "name:ru": "Аранмула",
+    "place": "village",
+    "postal_code": "689533",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q4784130",
+    "wikipedia": "en:Aranmula"
+  }
+},
+{
+  "type": "node",
+  "id": 7813929324,
+  "lat": 9.3047698,
+  "lon": 76.6587901,
+  "tags": {
+    "name": "Kurichimuttom",
+    "name:ml": "കുറിച്ചിമുട്ടം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7813929325,
+  "lat": 9.3248028,
+  "lon": 76.6768567,
+  "tags": {
+    "name": "Edayaranmula",
+    "name:ml": "ഇടയാറന്മുള",
+    "place": "village",
+    "postal_code": "689533",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 7813929326,
+  "lat": 9.3209326,
+  "lon": 76.6749318,
+  "tags": {
+    "addr:postcode": "689532",
+    "name": "Thuruthimala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7813929327,
+  "lat": 9.3180060,
+  "lon": 76.6836851,
+  "tags": {
+    "name": "Thottapuzhassery",
+    "name:ml": "തോട്ടപ്പുഴശേരി",
+    "place": "village",
+    "wikidata": "Q7796930",
+    "wikipedia": "en:Thottapuzhassery"
+  }
+},
+{
+  "type": "node",
+  "id": 7813929329,
+  "lat": 9.3104594,
+  "lon": 76.6759277,
+  "tags": {
+    "name": "Erumakkadu",
+    "name:ml": "എരുമക്കാട്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7817373789,
+  "lat": 9.3896274,
+  "lon": 76.6523101,
+  "tags": {
+    "name": "Puramattom",
+    "name:ml": "പുറമറ്റം",
+    "place": "village",
+    "postal_code": "689543",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 7817373827,
+  "lat": 9.3841323,
+  "lon": 76.5898857,
+  "tags": {
+    "name": "Manjadi",
+    "name:ml": "മഞ്ഞാടി",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7843245130,
+  "lat": 9.3223327,
+  "lon": 76.6330163,
+  "tags": {
+    "name": "Puthencavu",
+    "name:ml": "പുത്തൻകാവ്",
+    "place": "village",
+    "postal_code": "689123",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7262215",
+    "wikipedia": "en:Puthencavu"
+  }
+},
+{
+  "type": "node",
+  "id": 7843245136,
+  "lat": 9.3709710,
+  "lon": 76.5789803,
+  "tags": {
+    "name": "Thukalassery",
+    "name:ml": "തുകലശ്ശേരി",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7843245137,
+  "lat": 9.3666313,
+  "lon": 76.5842261,
+  "tags": {
+    "name": "Thirumoolapuram",
+    "name:ml": "തിരുമൂലപുരം",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7843245138,
+  "lat": 9.3587884,
+  "lon": 76.5881013,
+  "tags": {
+    "name": "Kuttoor",
+    "name:ml": "കുറ്റൂർ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7843245139,
+  "lat": 9.3369438,
+  "lon": 76.6025196,
+  "tags": {
+    "alt_name": "Kallisserry;Kallishery",
+    "name": "Kallissery",
+    "name:ml": "കല്ലിശേരി",
+    "place": "village",
+    "postal_code": "689124",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6353866",
+    "wikipedia": "en:Kallissery"
+  }
+},
+{
+  "type": "node",
+  "id": 8075455507,
+  "lat": 9.3198636,
+  "lon": 76.6115334,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mammen Memorial Hospital, Chengannur"
+  }
+},
+{
+  "type": "node",
+  "id": 8325616106,
+  "lat": 9.3813667,
+  "lon": 76.6705733,
+  "tags": {
+    "name": "Pattakkala",
+    "name:ml": "പാട്ടക്കാല",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8329710817,
+  "lat": 9.2592163,
+  "lon": 76.5959409,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "sanjeevani hospital ground"
+  }
+},
+{
+  "type": "node",
+  "id": 8344585689,
+  "lat": 9.2572669,
+  "lon": 76.5531092,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8344591583,
+  "lat": 9.2572067,
+  "lon": 76.5531057,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8347354856,
+  "lat": 9.2592207,
+  "lon": 76.5961500,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "SANJEEVANI MULTI SPECIALITY HOSPITAL, CHERIYANAD, CHENGANNUR"
+  }
+},
+{
+  "type": "node",
+  "id": 8353815016,
+  "lat": 9.3238097,
+  "lon": 76.4606461,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8417260211,
+  "lat": 9.3934202,
+  "lon": 76.5788126,
+  "tags": {
+    "addr:postcode": "689101",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "location": "9.3771936,76.5685048",
+    "name": "Thiruvalla medical mission hospital",
+    "operator": "PRIVATE",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 8440971006,
+  "lat": 9.4474698,
+  "lon": 76.5978989,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "dental clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8571117927,
+  "lat": 9.2590397,
+  "lon": 76.4637925,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Minhams homeo clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8668211017,
+  "lat": 9.4293888,
+  "lon": 76.6533693,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Homeo Hospital, Thuruthicad",
+    "survey:date": "2021-04-26"
+  }
+},
+{
+  "type": "node",
+  "id": 8828054372,
+  "lat": 9.3210410,
+  "lon": 76.6158612,
+  "tags": {
+    "addr:city": "Chengannur",
+    "addr:housenumber": "Thamarasseril Building,",
+    "addr:postcode": "689121",
+    "addr:street": "Temple Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Oommen's Eye Hospital, Chengannur",
+    "phone": "+91-479 245 3416"
+  }
+},
+{
+  "type": "node",
+  "id": 8839971750,
+  "lat": 9.3251690,
+  "lon": 76.6839999,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 8878923117,
+  "lat": 9.3958322,
+  "lon": 76.6141187,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sree Anjaneya Diabetic and Medical Centre",
+    "opening_hours": "24/7",
+    "survey:date": "2021-06-30"
+  }
+},
+{
+  "type": "node",
+  "id": 8943608184,
+  "lat": 9.3973381,
+  "lon": 76.6345009,
+  "tags": {
+    "name": "Kallooppara",
+    "name:ml": "കല്ലൂപ്പാറ",
+    "place": "village",
+    "population": "17719",
+    "wikidata": "Q6353921",
+    "wikipedia": "en:Kallooppara"
+  }
+},
+{
+  "type": "node",
+  "id": 8954592369,
+  "lat": 9.3445480,
+  "lon": 76.6513056,
+  "tags": {
+    "name": "Koipuram",
+    "name:ml": "കോയിപ്പുറം",
+    "place": "village",
+    "postal_code": "689531",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 8954592370,
+  "lat": 9.4309296,
+  "lon": 76.6726233,
+  "tags": {
+    "alt_name:ml": "കീഴ്വായ്പൂര്",
+    "name": "Keezhvaipur",
+    "name:ml": "കീഴ്വായ്പൂർ",
+    "place": "village",
+    "postal_code": "689587",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 8992527483,
+  "lat": 9.2699673,
+  "lon": 76.6119831,
+  "tags": {
+    "name": "Kodukulanji",
+    "name:ml": "കോടുകുളഞ്ഞി",
+    "place": "village",
+    "postal_code": "689508",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 8995791009,
+  "lat": 9.3667026,
+  "lon": 76.4767576,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Edathuva",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 9003228329,
+  "lat": 9.4098255,
+  "lon": 76.6355253,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Kalloopara",
+    "operator": "Department of Health and Family Welafare",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 9047304903,
+  "lat": 9.2943914,
+  "lon": 76.6014840,
+  "tags": {
+    "addr:city": "Ala",
+    "addr:postcode": "689126",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Homeo dispensary, ala"
+  }
+},
+{
+  "type": "node",
+  "id": 9047349641,
+  "lat": 9.2791886,
+  "lon": 76.6184975,
+  "tags": {
+    "addr:city": "Ala",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Family Health Centre pennukara, ala"
+  }
+},
+{
+  "type": "node",
+  "id": 9056402439,
+  "lat": 9.4268424,
+  "lon": 76.5459758,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hairgraaft-hair transplation hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9072954673,
+  "lat": 9.3687370,
+  "lon": 76.5083871,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9125637900,
+  "lat": 9.3794818,
+  "lon": 76.5448321,
+  "tags": {
+    "addr:city": "peringara",
+    "addr:postcode": "689108",
+    "addr:street": "Peringara-Chathenkery Road",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dentist",
+    "name": "Holy Queen Dental Clinic",
+    "opening_hours": "Mo-Sa 09:30-18:00",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 9237526382,
+  "lat": 9.3260722,
+  "lon": 76.5768622,
+  "tags": {
+    "alt_name": "Pandavar Nadu",
+    "name": "Pandanad",
+    "name:ml": "പാണ്ടനാട്",
+    "place": "village",
+    "postal_code": "689506",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7130486",
+    "wikipedia": "en:Pandanad"
+  }
+},
+{
+  "type": "node",
+  "id": 9237526414,
+  "lat": 9.3437311,
+  "lon": 76.5230985,
+  "tags": {
+    "name": "Niranam",
+    "name:ml": "നിരണം",
+    "place": "village",
+    "postal_code": "689621",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12064156",
+    "wikimedia_commons": "Category:Niranam",
+    "wikipedia": "en:Niranam"
+  }
+},
+{
+  "type": "node",
+  "id": 9301737684,
+  "lat": 9.4441440,
+  "lon": 76.5395628,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Denta Care Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 9301765977,
+  "lat": 9.4450177,
+  "lon": 76.5413009,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Samaritan Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9301796456,
+  "lat": 9.4429440,
+  "lon": 76.5366875,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Cure Center"
+  }
+},
+{
+  "type": "node",
+  "id": 9301895636,
+  "lat": 9.4451147,
+  "lon": 76.5335392,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Vijaya Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9363389522,
+  "lat": 9.3818003,
+  "lon": 76.5584438,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Urban family health centre",
+    "survey:date": "2021-12-24"
+  }
+},
+{
+  "type": "node",
+  "id": 9363458721,
+  "lat": 9.3787271,
+  "lon": 76.5692184,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Govt. Taluk hospital thiruvalla",
+    "survey:date": "2021-12-24"
+  }
+},
+{
+  "type": "node",
+  "id": 9364880517,
+  "lat": 9.4135287,
+  "lon": 76.5854760,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Govt ayurvedha hospital, Thiruvalla",
+    "opening_hours": "09:00-14:00",
+    "survey:date": "2021-12-25"
+  }
+},
+{
+  "type": "node",
+  "id": 9365011417,
+  "lat": 9.3978113,
+  "lon": 76.5791661,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Homeo Dispensary, Kuttapuzha",
+    "survey:date": "2021-12-25"
+  }
+},
+{
+  "type": "node",
+  "id": 9370952010,
+  "lat": 9.3918532,
+  "lon": 76.5474942,
+  "tags": {
+    "addr:city": "PERIGARA",
+    "addr:postcode": "689591",
+    "addr:street": "Swamipalam- Mepral Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "homeopathy",
+    "name": "GOVT HOMOEO DISPENSARY PERIMGARA"
+  }
+},
+{
+  "type": "node",
+  "id": 9381163780,
+  "lat": 9.2807131,
+  "lon": 76.6136212,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Goverment Ayurveda Dispensary Ala"
+  }
+},
+{
+  "type": "node",
+  "id": 9442075336,
+  "lat": 9.4122780,
+  "lon": 76.5561040,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pushpagiri Dental Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9651025728,
+  "lat": 9.4338265,
+  "lon": 76.6273287,
+  "tags": {
+    "name": "Chengaroor",
+    "name:ml": "ചെങ്ങരൂര്‍",
+    "place": "village",
+    "postal_code": "689594",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 9651043899,
+  "lat": 9.4449457,
+  "lon": 76.6218952,
+  "tags": {
+    "name": "Pulinthanam",
+    "name:en": "Pulinthanam",
+    "name:ml": "പുളിന്താനം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9717686957,
+  "lat": 9.2562319,
+  "lon": 76.5515747,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9853534893,
+  "lat": 9.3835048,
+  "lon": 76.6395921,
+  "tags": {
+    "addr:city": "Eraviperoor",
+    "addr:postcode": "689542",
+    "addr:street": "Thiruvalla - Pathanamthitta road",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Zion Dental & Implant clinic",
+    "opening_hours": "Mo-Sa 09:30-17:30"
+  }
+},
+{
+  "type": "node",
+  "id": 9995067861,
+  "lat": 9.4305538,
+  "lon": 76.5870401,
+  "tags": {
+    "name": "Vellappally",
+    "name:ml": "വെള്ളാപ്പള്ളി",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10045433494,
+  "lat": 9.2799931,
+  "lon": 76.5205235,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 10052773672,
+  "lat": 9.2710962,
+  "lon": 76.5928189,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 10137525404,
+  "lat": 9.3717042,
+  "lon": 76.4610500,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Kallarackal Pneuma Health Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10143187334,
+  "lat": 9.3542852,
+  "lon": 76.6234922,
+  "tags": {
+    "name": "Othera",
+    "name:ml": "ഓതറ",
+    "place": "village",
+    "postal_code": "689546",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7108656",
+    "wikipedia": "en:Othera"
+  }
+},
+{
+  "type": "node",
+  "id": 10143187335,
+  "lat": 9.3338188,
+  "lon": 76.6496799,
+  "tags": {
+    "name": "Nellickal",
+    "name:ml": "നെല്ലിക്കൽ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10143187336,
+  "lat": 9.3147976,
+  "lon": 76.6487953,
+  "tags": {
+    "name": "Neervilakom",
+    "name:ml": "നീർവിളാകം",
+    "place": "village",
+    "postal_code": "689122",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6986964",
+    "wikipedia": "en:Neervilakom"
+  }
+},
+{
+  "type": "node",
+  "id": 10213956203,
+  "lat": 9.2588920,
+  "lon": 76.6594901,
+  "tags": {
+    "name": "Manthuka",
+    "name:ml": "മാന്തുക",
+    "place": "village",
+    "postal_code": "689503",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 10213956204,
+  "lat": 9.2576361,
+  "lon": 76.6767811,
+  "tags": {
+    "name": "Ullannoor",
+    "name:ml": "ഉള്ളന്നൂർ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10213956209,
+  "lat": 9.2594714,
+  "lon": 76.4641226,
+  "tags": {
+    "name": "Nangiarkulangara",
+    "name:ml": "നങ്ങ്യാർകുളങ്ങര",
+    "name:ta": "நங்கியார்குளங்கரை",
+    "place": "town",
+    "postal_code": "690513",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q2646185",
+    "wikipedia": "en:Nangiarkulangara"
+  }
+},
+{
+  "type": "node",
+  "id": 10574432902,
+  "lat": 9.3103540,
+  "lon": 76.6001538,
+  "tags": {
+    "name": "Perissery",
+    "name:ml": "പെരിശ്ശേരി",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10574432903,
+  "lat": 9.3011801,
+  "lon": 76.5869772,
+  "tags": {
+    "name": "Puliyoor",
+    "name:ml": "പുലിയൂർ",
+    "place": "village",
+    "postal_code": "689510",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 10574432904,
+  "lat": 9.3772752,
+  "lon": 76.5577876,
+  "tags": {
+    "name": "Kavumbhagom",
+    "name:ml": "കാവുംഭാഗം",
+    "place": "suburb",
+    "wikidata": "Q6379363"
+  }
+},
+{
+  "type": "node",
+  "id": 10893796033,
+  "lat": 9.3674124,
+  "lon": 76.6568494,
+  "tags": {
+    "alt_name:en": "Kombanad",
+    "name": "Kumbanad",
+    "name:kn": "ಕುಂಬನಾದ",
+    "name:ml": "കുമ്പനാട്",
+    "name:ta": "கும்பநாடு",
+    "place": "town",
+    "postal_code": "689547",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6443709",
+    "wikimedia_commons": "Category:Kumbanad",
+    "wikipedia": "en:Kumbanad"
+  }
+},
+{
+  "type": "node",
+  "id": 11169822305,
+  "lat": 9.4166567,
+  "lon": 76.5498236,
+  "tags": {
+    "name": "Idinjillam",
+    "name:ml": "ഇടിഞ്ഞില്ലം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11169822306,
+  "lat": 9.3985843,
+  "lon": 76.5661186,
+  "tags": {
+    "name": "Muthoor",
+    "name:ml": "മുത്തൂർ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11169822307,
+  "lat": 9.4391495,
+  "lon": 76.5656883,
+  "tags": {
+    "name": "Thrikkodithanam",
+    "name:en": "Thrikkodithanam",
+    "name:ml": "തൃക്കൊടിത്താനം",
+    "place": "village",
+    "postal_code": "686105",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7798160",
+    "wikipedia": "en:Thrikkodithanam"
+  }
+},
+{
+  "type": "node",
+  "id": 11169822308,
+  "lat": 9.4256564,
+  "lon": 76.5620636,
+  "tags": {
+    "name": "Nalukody",
+    "name:ml": "നാലുകോടി",
+    "place": "village",
+    "postal_code": "686548",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q16135440"
+  }
+},
+{
+  "type": "node",
+  "id": 11758917816,
+  "lat": 9.4103341,
+  "lon": 76.4547920,
+  "tags": {
+    "alt_name": "Kodupunna",
+    "name": "Koduppunna",
+    "name:ml": "കൊടുപ്പുന്ന",
+    "place": "village",
+    "wikidata": "Q15143915",
+    "wikipedia": "en:Koduppunna"
+  }
+},
+{
+  "type": "node",
+  "id": 11759372196,
+  "lat": 9.3661184,
+  "lon": 76.4772034,
+  "tags": {
+    "name": "Edathua",
+    "name:ml": "എടത്വാ",
+    "place": "village",
+    "postal_code": "689573",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q116177757"
+  }
+},
+{
+  "type": "node",
+  "id": 11782243393,
+  "lat": 9.2897167,
+  "lon": 76.6715272,
+  "tags": {
+    "name": "Elimukku",
+    "name:ml": "എളിമുക്ക്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11813224374,
+  "lat": 9.2945936,
+  "lon": 76.6023272,
+  "tags": {
+    "name": "Ala",
+    "name:ml": "ആലാ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11817179173,
+  "lat": 9.2520417,
+  "lon": 76.5052213,
+  "tags": {
+    "name": "Karippuzha",
+    "place": "village",
+    "postal_code": "690103",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11817968409,
+  "lat": 9.2680186,
+  "lon": 76.5479115,
+  "tags": {
+    "alt_name": "Ulunthy",
+    "junction": "yes",
+    "name": "Ulunthi",
+    "name:ml": "ഉളുന്തി",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11826462516,
+  "lat": 9.2878255,
+  "lon": 76.5247239,
+  "tags": {
+    "name": "Thripperumthura",
+    "name:ml": "തൃപ്പെരുന്തുറ",
+    "place": "village",
+    "postal_code": "690105",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11826462527,
+  "lat": 9.2718399,
+  "lon": 76.5363708,
+  "tags": {
+    "name": "Chennithala",
+    "name:ml": "ചെന്നിത്തല",
+    "place": "village",
+    "postal_code": "690105",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q5091513"
+  }
+},
+{
+  "type": "node",
+  "id": 11834278021,
+  "lat": 9.3432746,
+  "lon": 76.5788008,
+  "tags": {
+    "name": "Thiruvanvandoor",
+    "name:ml": "തിരുവന്‍വണ്ടൂര്‍",
+    "place": "village",
+    "wikidata": "Q7785521"
+  }
+},
+{
+  "type": "node",
+  "id": 11876087826,
+  "lat": 9.3715502,
+  "lon": 76.5194685,
+  "tags": {
+    "alt_name": "Nedumpram",
+    "name": "Nedumpuram",
+    "name:ml": "നെടുമ്പുറം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11899322268,
+  "lat": 9.4205301,
+  "lon": 76.4944567,
+  "tags": {
+    "name": "Kidangara",
+    "name:ml": "കിടങ്ങറ",
+    "place": "village",
+    "postal_code": "686102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11914508423,
+  "lat": 9.4472958,
+  "lon": 76.4708729,
+  "tags": {
+    "name": "Veliyanadu",
+    "name:ml": "വെളിയനാട്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11914588298,
+  "lat": 9.4356657,
+  "lon": 76.4849454,
+  "tags": {
+    "alt_name": "Kunnamkary",
+    "alt_name_2": "Kunnankary",
+    "name": "Kunnamkari",
+    "name:ml": "കുന്നംകരി",
+    "place": "village",
+    "postal_code": "686102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 12916842515,
+  "lat": 9.4052710,
+  "lon": 76.6963397,
+  "tags": {
+    "alt_name": "Valakuzhi, Valakkuzhy",
+    "name": "Valakuzhy",
+    "name:ml": "വാളക്കുഴി",
+    "place": "village",
+    "postal_code": "689544",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 12916917031,
+  "lat": 9.3954031,
+  "lon": 76.6877540,
+  "tags": {
+    "name": "Thelliyoor",
+    "name:ml": "തെള്ളിയൂർ",
+    "place": "village",
+    "postal_code": "689544",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7781040"
+  }
+},
+{
+  "type": "node",
+  "id": 13021382536,
+  "lat": 9.3209473,
+  "lon": 76.6230319,
+  "tags": {
+    "name": "Angadikkal",
+    "name:ml": "അങ്ങാടിക്കൽ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13028073237,
+  "lat": 9.3138522,
+  "lon": 76.5408654,
+  "tags": {
+    "name": "Kurattikkadu",
+    "name:ml": "കുരട്ടിക്കാട്",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13516248001,
+  "lat": 9.2802569,
+  "lon": 76.4596848,
+  "tags": {
+    "addr:postcode": "690514",
+    "addr:street": "Harippad Town Road",
+    "amenity": "hospital",
+    "name": "ഓപി & ഡയഗ്നോസ്റ്റിക്ക് സെന്റർ",
+    "name:en": "OP & Diagnostic Block"
+  }
+},
+{
+  "type": "node",
+  "id": 13597631684,
+  "lat": 9.3526634,
+  "lon": 76.6933446,
+  "tags": {
+    "name": "Thottapuzhassery",
+    "name:ml": "തോട്ടപ്പുഴശ്ശേരി",
+    "place": "village",
+    "wikidata": "Q7796930",
+    "wikipedia": "en:Thottapuzhassery"
+  }
+},
+{
+  "type": "node",
+  "id": 13597631686,
+  "lat": 9.3287940,
+  "lon": 76.6461078,
+  "tags": {
+    "name": "Arattupuzha",
+    "name:ml": "ആറാട്ടുപുഴ",
+    "place": "village",
+    "postal_code": "689123",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q4784449",
+    "wikipedia": "en:Arattupuzha"
+  }
+},
+{
+  "type": "node",
+  "id": 13597631687,
+  "lat": 9.3631654,
+  "lon": 76.6283717,
+  "tags": {
+    "name": "Kozhimala",
+    "name:ml": "കോഴിമല",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13597631688,
+  "lat": 9.3758462,
+  "lon": 76.6123136,
+  "tags": {
+    "name": "Vallamkulam",
+    "name:ml": "വള്ളംകുളം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13597631690,
+  "lat": 9.3102523,
+  "lon": 76.6373470,
+  "tags": {
+    "name": "Piralassery",
+    "name:ml": "പിരളശ്ശേരി",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13646953122,
+  "lat": 9.3359177,
+  "lon": 76.6758741,
+  "tags": {
+    "name": "Poovathoor",
+    "name:ml": "പൂവത്തൂർ",
+    "place": "village",
+    "postal_code": "689531",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13646953125,
+  "lat": 9.4231250,
+  "lon": 76.6623566,
+  "tags": {
+    "name": "Thuruthicad",
+    "name:ml": "തുരുത്തിക്കാട്",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13646953126,
+  "lat": 9.4073313,
+  "lon": 76.5842425,
+  "tags": {
+    "name": "Kizhakken Muthoor",
+    "name:ml": "കിഴക്കന്‍ മുത്തൂര്‍",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13646953130,
+  "lat": 9.3621057,
+  "lon": 76.5633563,
+  "tags": {
+    "name": "Venpala",
+    "name:ml": "വെൺപാല",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13646953131,
+  "lat": 9.3661385,
+  "lon": 76.5001970,
+  "tags": {
+    "name": "Thalavady",
+    "name:ml": "തലവടി",
+    "place": "village",
+    "postal_code": "689572",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633376,
+  "lat": 9.4468002,
+  "lon": 76.5973915,
+  "tags": {
+    "name": "Manthanam",
+    "name:ml": "മാന്താനം",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633378,
+  "lat": 9.3800474,
+  "lon": 76.5438844,
+  "tags": {
+    "name": "Peringara",
+    "name:ml": "പെരിങ്ങര",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633379,
+  "lat": 9.3951154,
+  "lon": 76.5346069,
+  "tags": {
+    "name": "Mepral",
+    "name:ml": "മേപ്രാൽ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633384,
+  "lat": 9.4463168,
+  "lon": 76.5299088,
+  "tags": {
+    "name": "Vandipetta",
+    "name:ml": "വണ്ടിപ്പേട്ട",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633385,
+  "lat": 9.4442258,
+  "lon": 76.5536428,
+  "tags": {
+    "name": "Fathimapuram",
+    "name:ml": "ഫാത്തിമാപുരം",
+    "place": "suburb",
+    "postal_code": "686102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633387,
+  "lat": 9.3970902,
+  "lon": 76.6128778,
+  "tags": {
+    "name": "Kaviyoor",
+    "name:ml": "കവിയൂർ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13737633388,
+  "lat": 9.4243708,
+  "lon": 76.6178396,
+  "tags": {
+    "name": "Mundiappally",
+    "name:ml": "മുണ്ടിയപ്പള്ളി",
+    "place": "village",
+    "postal_code": "689581",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13754634655,
+  "lat": 9.2602734,
+  "lon": 76.6360253,
+  "tags": {
+    "name": "Kozhuvalloor",
+    "name:ml": "കൊഴുവല്ലൂര്‍",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13754634656,
+  "lat": 9.2938459,
+  "lon": 76.6946306,
+  "tags": {
+    "name": "Perumkunnil Junction",
+    "name:ml": "പെരുംകുന്നില്‍ ജങ്ക്ഷൻ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13787560491,
+  "lat": 9.2531663,
+  "lon": 76.5653349,
+  "tags": {
+    "name": "Thazhakara",
+    "name:ml": "തഴക്കര",
+    "place": "village",
+    "postal_code": "690102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13791029000,
+  "lat": 9.2993507,
+  "lon": 76.6680045,
+  "tags": {
+    "name": "Vallana",
+    "name:ml": "വല്ലന",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13791077002,
+  "lat": 9.3315491,
+  "lon": 76.6061826,
+  "tags": {
+    "name": "Mundancavu",
+    "name:ml": "മുണ്ടൻകാവ്",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13791077003,
+  "lat": 9.3094910,
+  "lon": 76.5646930,
+  "tags": {
+    "name": "Budhanoor",
+    "name:ml": "ബുധനൂർ",
+    "place": "village",
+    "postal_code": "689510",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "way",
+  "id": 257572478,
+  "center": {
+    "lat": 9.3810014,
+    "lon": 76.5807833
+  },
+  "nodes": [
+    2630644269,
+    4843802489,
+    2630644270,
+    2909150414,
+    2909150416,
+    2630644271,
+    2909150415,
+    2630644272,
+    5210605097,
+    2909150410,
+    2630644269
+  ],
+  "tags": {
+    "addr:city": "Thiruvalla",
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Tiruvalla",
+    "addr:postcode": "689101",
+    "addr:state": "Kerala",
+    "addr:street": "pushpagiri road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pushpagiri Institute Of Medical Science And Research Centre",
+    "name:en": "Pushpagiri Institute Of Medical Science And Research Centre",
+    "name:ml": "പുഷ്പഗിരി ആശുപത്രി, തിരുവല്ല",
+    "operator:type": "private",
+    "source": "OpenGovernmentData",
+    "website": "https://pushpagiri.in/",
+    "wikidata": "Q7261842",
+    "wikimedia_commons": "File:Pushpagiri Institute of Medical Sciences & Research Center.jpg",
+    "wikipedia": "en:Pushpagiri Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 480615561,
+  "center": {
+    "lat": 9.4164376,
+    "lon": 76.5753808
+  },
+  "nodes": [
+    4735914864,
+    4735914865,
+    4735914866,
+    4735914867,
+    4735914868,
+    4735914869,
+    4735914870,
+    4735914871,
+    4735914872,
+    4735914873,
+    4735914874,
+    9391304944,
+    4735914875,
+    4735914864
+  ],
+  "tags": {
+    "alt_name": "BMCH",
+    "amenity": "hospital",
+    "contact:facebook": "BelieversHosp",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;intensive;vaccination",
+    "image": "https://www.bcmch.org/asset/uploads/common/17591230685ffd7ae19870e.jpg",
+    "name": "Believers Church Medical College Hospital",
+    "phone": "+91-4692703100",
+    "website": "https://www.bcmch.org",
+    "wikidata": "Q19596035",
+    "wikimedia_commons": "File:Believers-Church-Medical-Center-Hospital.jpg",
+    "wikipedia": "en:Believers Church Medical College Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 484565615,
+  "center": {
+    "lat": 9.3265213,
+    "lon": 76.5400067
+  },
+  "nodes": [
+    4773146616,
+    8344200172,
+    4773146617,
+    8344200192,
+    4773146618,
+    5886858811,
+    4773146619,
+    6328375612,
+    6328375611,
+    4773146616
+  ],
+  "tags": {
+    "alt_name": "Parumala Hospital",
+    "alt_name:ml": "പരുമല ആശുപത്രി",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "St. Gregorios Medical Mission Hospital",
+    "name:ml": "പരുമല സെന്റ് ഗ്രിഗോറിയോസ് മെഡിക്കൽ-മിഷൻ ആശുപത്രി",
+    "operator": "Malankara Orthodox Church",
+    "operator:type": "religious",
+    "website": "https://www.parumalahospital.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 538057365,
+  "center": {
+    "lat": 9.3784147,
+    "lon": 76.5566209
+  },
+  "nodes": [
+    5208862667,
+    5208862668,
+    5208862669,
+    5208862670,
+    5208862667
+  ],
+  "tags": {
+    "addr:city": "Kavumbhagom",
+    "addr:postcode": "689102",
+    "amenity": "hospital",
+    "location": "9.378310,76.556795",
+    "name": "G K Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 623152281,
+  "center": {
+    "lat": 9.3474548,
+    "lon": 76.5565725
+  },
+  "nodes": [
+    5885269142,
+    5885269143,
+    5885269144,
+    5885269145,
+    5885269142
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "PHC Eramallikara",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "phone": "+91-479 2427002"
+  }
+},
+{
+  "type": "way",
+  "id": 628314833,
+  "center": {
+    "lat": 9.3837480,
+    "lon": 76.5266278
+  },
+  "nodes": [
+    5931633713,
+    5931633714,
+    5931633715,
+    5931633716,
+    5931633713
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "CHC Chathankary",
+    "operator": "DHS",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 635046725,
+  "center": {
+    "lat": 9.3666770,
+    "lon": 76.5451403
+  },
+  "nodes": [
+    5991614529,
+    5991614530,
+    5991614531,
+    5991614532,
+    10025320500,
+    10025320499,
+    10025320498,
+    10025320497,
+    5991614529
+  ],
+  "tags": {
+    "addr:city": "Podiyadi",
+    "addr:housenumber": "nedumpuram grama panchayat office",
+    "addr:postcode": "689110",
+    "addr:street": "Kayamkulam - Thiruvalla Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre Nedumpuram",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1192"
+  }
+},
+{
+  "type": "way",
+  "id": 635999607,
+  "center": {
+    "lat": 9.3075471,
+    "lon": 76.5339028
+  },
+  "nodes": [
+    5998177185,
+    5998177186,
+    5998177187,
+    5998177188,
+    5998177185
+  ],
+  "tags": {
+    "addr:city": "Alumoodu, Mannar",
+    "addr:district": "Alappuzha",
+    "addr:street": "state highway 6",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Vue Eye Care"
+  }
+},
+{
+  "type": "way",
+  "id": 636097888,
+  "center": {
+    "lat": 9.2740442,
+    "lon": 76.6436154
+  },
+  "nodes": [
+    5998922260,
+    5998922261,
+    5998922262,
+    5998922263,
+    5998922260
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre Mulakuzha",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "phone": "+91-4792422577",
+    "ref": "1269"
+  }
+},
+{
+  "type": "way",
+  "id": 636131167,
+  "center": {
+    "lat": 9.3156673,
+    "lon": 76.6177538
+  },
+  "nodes": [
+    5999148968,
+    5999148969,
+    5999148971,
+    5999148972,
+    6421179470,
+    6421179469,
+    6421179468,
+    6421179467,
+    6421179466,
+    6421179465,
+    6421179464,
+    6421179463,
+    5999148968
+  ],
+  "tags": {
+    "addr:city": "Chengannur",
+    "addr:postcode": "689121",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;ophthalmology;surgery;orthodontics;maternity",
+    "name": "Taluk Headquarters Hospital Chengannur",
+    "operator": "Department of Health and Family Welfare",
+    "ref": "1265"
+  }
+},
+{
+  "type": "way",
+  "id": 638599724,
+  "center": {
+    "lat": 9.2825122,
+    "lon": 76.5637375
+  },
+  "nodes": [
+    6018398947,
+    6018398948,
+    6018398949,
+    6018398950,
+    6018398951,
+    6791328346,
+    6791328345,
+    6791328344,
+    6791328347,
+    6018398952,
+    6791328348,
+    6791328349,
+    6018398947
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center Bhudhanoor",
+    "ref": "1266"
+  }
+},
+{
+  "type": "way",
+  "id": 639162288,
+  "center": {
+    "lat": 9.3017095,
+    "lon": 76.5934104
+  },
+  "nodes": [
+    6023091047,
+    6023091048,
+    6023091049,
+    6023091050,
+    6023091051,
+    6023091052,
+    6023091053,
+    6023091054,
+    6023091047
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Ayurveda Dispensary Puliyoor"
+  }
+},
+{
+  "type": "way",
+  "id": 639167602,
+  "center": {
+    "lat": 9.3469233,
+    "lon": 76.5243557
+  },
+  "nodes": [
+    6023153749,
+    6023153750,
+    6023153751,
+    6023153752,
+    6023153753,
+    6023153754,
+    6023153749
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Family Health Centre, Niranam",
+    "ref": "1201"
+  }
+},
+{
+  "type": "way",
+  "id": 640095320,
+  "center": {
+    "lat": 9.3793107,
+    "lon": 76.5248174
+  },
+  "nodes": [
+    6030329501,
+    6030329502,
+    6030329503,
+    6030329504,
+    6030329501
+  ],
+  "tags": {
+    "addr:city": "pathanamthitta",
+    "addr:postcode": "689112",
+    "addr:state": "kerala",
+    "addr:street": "kunnamthanam",
+    "amenity": "hospital",
+    "health_facility:type": "health_centre",
+    "healthcare": "hospital",
+    "name": "Community Health Centre, Chathenkary",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1199"
+  }
+},
+{
+  "type": "way",
+  "id": 644570929,
+  "center": {
+    "lat": 9.3099482,
+    "lon": 76.5587507
+  },
+  "nodes": [
+    6061737461,
+    6061737462,
+    6061737463,
+    6061737464,
+    6061737461
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center, Kadamboor",
+    "operator:type": "government",
+    "phone": "+91-4792323841",
+    "ref": "1268"
+  }
+},
+{
+  "type": "way",
+  "id": 645004968,
+  "center": {
+    "lat": 9.2516789,
+    "lon": 76.5709389
+  },
+  "nodes": [
+    6064301013,
+    6064301014,
+    6064301015,
+    6064301016,
+    6064301017,
+    6064301018,
+    6064301019,
+    6064301020,
+    6064301021,
+    6064301022,
+    6064301013
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "St Jerome Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 654850132,
+  "center": {
+    "lat": 9.3540947,
+    "lon": 76.5917668
+  },
+  "nodes": [
+    6136197267,
+    6136197268,
+    6136197269,
+    6136197270,
+    6136197267
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "layer": "1",
+    "name": "Government Ayurvedha Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 671588488,
+  "center": {
+    "lat": 9.3575101,
+    "lon": 76.5902040
+  },
+  "nodes": [
+    6289138393,
+    6289138394,
+    6289138395,
+    6289138396,
+    6289138397,
+    6289138398,
+    6289138399,
+    6289138400,
+    6289138401,
+    6289138402,
+    6289138403,
+    6289138404,
+    6289138393
+  ],
+  "tags": {
+    "addr:city": "chittar",
+    "addr:district": "pathanamthitta",
+    "addr:postcode": "689663",
+    "addr:state": "kerala",
+    "addr:street": "chittar",
+    "amenity": "hospital",
+    "health_facility:type": "CHC",
+    "healthcare": "hospital",
+    "name": "Community Health Centre ,Chittar",
+    "operator": "department of health services",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 684506446,
+  "center": {
+    "lat": 9.2861804,
+    "lon": 76.4599042
+  },
+  "nodes": [
+    6413279991,
+    6413279992,
+    6413279993,
+    6413279994,
+    6413279991
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center Harippad",
+    "ref": "1303"
+  }
+},
+{
+  "type": "way",
+  "id": 685520732,
+  "center": {
+    "lat": 9.2799474,
+    "lon": 76.4599579
+  },
+  "nodes": [
+    6424318592,
+    6424318589,
+    6424318582,
+    6424318578,
+    6424318577,
+    6424318574,
+    6424318572,
+    6424318571,
+    6424318573,
+    6424318581,
+    6424318579,
+    6424318569,
+    6424318570,
+    6424318575,
+    6424318576,
+    6424318580,
+    6424318590,
+    6424318584,
+    6424318583,
+    6424318585,
+    6424318586,
+    6424318591,
+    6424318587,
+    6424318588,
+    6424318592
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Taluk Head Quarters Hospital Haripad",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1295"
+  }
+},
+{
+  "type": "way",
+  "id": 727987218,
+  "center": {
+    "lat": 9.2797998,
+    "lon": 76.6142756
+  },
+  "nodes": [
+    6822028997,
+    6822028996,
+    6822028995,
+    6822028994,
+    6822028997
+  ],
+  "tags": {
+    "addr:city": "Chemmathmukk",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Ayurvedic dispensary, Chemmathmukk"
+  }
+},
+{
+  "type": "way",
+  "id": 728827687,
+  "center": {
+    "lat": 9.3016755,
+    "lon": 76.5810618
+  },
+  "nodes": [
+    6828287671,
+    9129700870,
+    6828287672,
+    6828287673,
+    9129700873,
+    6828287674,
+    6828287671
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre Puliyoor",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "phone": "+91-4792466555",
+    "ref": "1270"
+  }
+},
+{
+  "type": "way",
+  "id": 767461631,
+  "center": {
+    "lat": 9.3887080,
+    "lon": 76.6519998
+  },
+  "nodes": [
+    7165672352,
+    7165672353,
+    7165672354,
+    7165672355,
+    7165672352
+  ],
+  "tags": {
+    "addr:city": "Puramattom kumbanad",
+    "addr:postcode": "689543",
+    "addr:street": "Puramattom",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre, Puramattom",
+    "operator": "DHS",
+    "operator:type": "government",
+    "ref": "1189"
+  }
+},
+{
+  "type": "way",
+  "id": 771683423,
+  "center": {
+    "lat": 9.3895741,
+    "lon": 76.5786806
+  },
+  "nodes": [
+    7203960068,
+    7203960069,
+    7203960070,
+    7203960071,
+    7203960068
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "DRC SLR Diagnostic services"
+  }
+},
+{
+  "type": "way",
+  "id": 788831914,
+  "center": {
+    "lat": 9.4135836,
+    "lon": 76.5856178
+  },
+  "nodes": [
+    7375007182,
+    7375007183,
+    7375007184,
+    7375023485,
+    7375007182
+  ],
+  "tags": {
+    "addr:postcode": "689103",
+    "addr:street": "Thiruvalla - Mallappally Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Goverment Ayurveda Hospital, Paipad"
+  }
+},
+{
+  "type": "way",
+  "id": 790459244,
+  "center": {
+    "lat": 9.3342832,
+    "lon": 76.6531449
+  },
+  "nodes": [
+    7389978701,
+    7389978700,
+    7479844377,
+    7389978699,
+    7389978698,
+    7389978701
+  ],
+  "tags": {
+    "addr:city": "nellickal",
+    "addr:district": "pathanamthitta",
+    "addr:postcode": "689531",
+    "addr:state": "kerala",
+    "addr:street": "koipuram",
+    "amenity": "hospital",
+    "health_facility:type": "health care facility",
+    "healthcare": "hospital",
+    "name": "Family Health Centre, Koipuram",
+    "operator": "DHS",
+    "operator:type": "government",
+    "ref": "1209"
+  }
+},
+{
+  "type": "way",
+  "id": 797856925,
+  "center": {
+    "lat": 9.4104314,
+    "lon": 76.6353324
+  },
+  "nodes": [
+    7462432120,
+    7462432107,
+    8664154639,
+    8911270737,
+    7462432109,
+    7462432115,
+    7462432101,
+    7462432120
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Hospital Kallooppara",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "public",
+    "ref": "1207"
+  }
+},
+{
+  "type": "way",
+  "id": 798250894,
+  "center": {
+    "lat": 9.2857726,
+    "lon": 76.5245093
+  },
+  "nodes": [
+    7465997810,
+    7465997811,
+    7465997812,
+    7465997813,
+    7465997814,
+    7465997815,
+    7465997816,
+    7465997810
+  ],
+  "tags": {
+    "addr:city": "chennithala",
+    "addr:postcode": "690105",
+    "addr:street": "mayara road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "kvm ayurvedic hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 798621585,
+  "center": {
+    "lat": 9.3785752,
+    "lon": 76.5694167
+  },
+  "nodes": [
+    7469392124,
+    7469392125,
+    7469392126,
+    7469392127,
+    7469392128,
+    7470368619,
+    7469392130,
+    7469392131,
+    7469392132,
+    7469392124
+  ],
+  "tags": {
+    "addr:city": "THiruvalla",
+    "addr:street": "Kayamkulam - Thiruvalla Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Taluk Headquarters Hospital Thiruvalla",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1204"
+  }
+},
+{
+  "type": "way",
+  "id": 798626112,
+  "center": {
+    "lat": 9.2562213,
+    "lon": 76.5516000
+  },
+  "nodes": [
+    7469427040,
+    7469427041,
+    7469427042,
+    7469427043,
+    7469427044,
+    7469427045,
+    7469427046,
+    7469427047,
+    7469427040
+  ],
+  "tags": {
+    "addr:city": "mavelikara",
+    "addr:district": "Alappuzha",
+    "addr:postcode": "690101",
+    "addr:state": "Kerala",
+    "addr:street": "Mavelikkara - Kozhencherry Road",
+    "amenity": "hospital",
+    "health_facility:type": "clinic",
+    "healthcare": "hospital",
+    "name": "District Hospital Mavelikkara",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 798884032,
+  "center": {
+    "lat": 9.3200047,
+    "lon": 76.6115078
+  },
+  "nodes": [
+    7471657159,
+    7471657160,
+    7471657161,
+    7471657162,
+    7471657163,
+    7471657159
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 799270955,
+  "center": {
+    "lat": 9.2977419,
+    "lon": 76.6679756
+  },
+  "nodes": [
+    7475031132,
+    7475031133,
+    7475031138,
+    7475031142,
+    7475031132
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Vallana",
+    "operator": "DHS",
+    "operator:type": "government",
+    "ref": "1275"
+  }
+},
+{
+  "type": "way",
+  "id": 799276409,
+  "center": {
+    "lat": 9.3192781,
+    "lon": 76.6220573
+  },
+  "nodes": [
+    7475238389,
+    7475238390,
+    7475238391,
+    7475238392,
+    7475238389
+  ],
+  "tags": {
+    "addr:city": "Chengannur",
+    "addr:street": "Chengannur-Kozhencherry Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ESIC Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 799276421,
+  "center": {
+    "lat": 9.3331381,
+    "lon": 76.5938896
+  },
+  "nodes": [
+    7475238523,
+    9878417043,
+    9878417044,
+    7475238526,
+    7475238527,
+    7475238528,
+    7475238529,
+    7475238530,
+    7475238533,
+    7475238534,
+    7475238523
+  ],
+  "tags": {
+    "addr:postcode": "689124",
+    "alt_name": "Dr. KM Cherian Institute of Medical Sciences;KMC Hospital;Kalliserry Aashupathri",
+    "amenity": "hospital",
+    "email": "info@drkmcims.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology",
+    "name": "Kallissery Hospital",
+    "name:ml": "കല്ലിശേരി ആശുപത്രി",
+    "official_name": "Dr. KM Cherian Institute of Medical Sciences",
+    "phone": "+91-479 236 3456;0479 2427007;9188086888;9188026888",
+    "short_name": "KMC Hospital",
+    "website": "https://drkmcims.com"
+  }
+},
+{
+  "type": "way",
+  "id": 799276422,
+  "center": {
+    "lat": 9.3241986,
+    "lon": 76.5765972
+  },
+  "nodes": [
+    7475238535,
+    7475238536,
+    7475238537,
+    7475238538,
+    7475238539,
+    7475238540,
+    7475238541,
+    7475238542,
+    7475238543,
+    7475238544,
+    7475238545,
+    7475238546,
+    7475238547,
+    7475238548,
+    7475238549,
+    7475238550,
+    7475238535
+  ],
+  "tags": {
+    "addr:city": "pandanad",
+    "addr:postcode": "689506",
+    "addr:street": "Chengannur Parumala Mannar Road Keezhuvanmazhy,Pandanad",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Community Health Centre pandanad",
+    "operator": "Health Care Centre",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 799337102,
+  "center": {
+    "lat": 9.3048950,
+    "lon": 76.6355972
+  },
+  "nodes": [
+    7475762306,
+    7475762307,
+    7475762308,
+    7475762309,
+    7475762310,
+    7475762311,
+    7475762312,
+    7475762313,
+    7475762314,
+    7475762315,
+    7475762316,
+    7475762317,
+    7475762318,
+    7475762319,
+    7475762320,
+    7475762321,
+    7475762322,
+    7475762323,
+    7475762324,
+    7475762325,
+    7475762326,
+    7475762327,
+    7475762328,
+    7475762329,
+    7475762330,
+    7475762331,
+    7475762332,
+    7475762333,
+    6046237438,
+    7475762334,
+    7475762335,
+    7475762336,
+    7475762337,
+    7475762306
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Century Hospital Mulakkuzha"
+  }
+},
+{
+  "type": "way",
+  "id": 799735346,
+  "center": {
+    "lat": 9.4276496,
+    "lon": 76.6976802
+  },
+  "nodes": [
+    7479399997,
+    7479399998,
+    7479399999,
+    7479400000,
+    7479399997
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Centre, Ezhumattoor",
+    "operator": "DHS",
+    "operator:type": "government",
+    "ref": "1198"
+  }
+},
+{
+  "type": "way",
+  "id": 799754268,
+  "center": {
+    "lat": 9.4414990,
+    "lon": 76.6123250
+  },
+  "nodes": [
+    7479620837,
+    7479620838,
+    7479620840,
+    7479620841,
+    7479620837
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Kunnamthanam",
+    "operator": "DHS",
+    "operator:type": "government",
+    "ref": "1205"
+  }
+},
+{
+  "type": "way",
+  "id": 799755683,
+  "center": {
+    "lat": 9.3649818,
+    "lon": 76.4772545
+  },
+  "nodes": [
+    7479634579,
+    7479634580,
+    7479634581,
+    7743023693,
+    7479634579
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Community Health Center Edathuva",
+    "operator": "Department of Health Sevices",
+    "operator:type": "government",
+    "ref": "1241"
+  }
+},
+{
+  "type": "way",
+  "id": 799791763,
+  "center": {
+    "lat": 9.3978234,
+    "lon": 76.6057705
+  },
+  "nodes": [
+    7480007815,
+    7480007816,
+    7480007817,
+    7480007818,
+    7480007819,
+    7480007820,
+    7480007815
+  ],
+  "tags": {
+    "addr:city": "thiruvalla",
+    "addr:district": "pathanamthitta",
+    "addr:postcode": "689582",
+    "addr:state": "kerala",
+    "addr:street": "kaviyoor",
+    "amenity": "hospital",
+    "health_facility:type": "clinic",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre, Kaviyoor",
+    "operator": "department of health services",
+    "operator:type": "government",
+    "ref": "1200"
+  }
+},
+{
+  "type": "way",
+  "id": 799826972,
+  "center": {
+    "lat": 9.3920751,
+    "lon": 76.5788686
+  },
+  "nodes": [
+    7480429689,
+    7480415580,
+    7480415570,
+    7480415564,
+    7480429689
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 800673037,
+  "center": {
+    "lat": 9.4075717,
+    "lon": 76.4654455
+  },
+  "nodes": [
+    7488784696,
+    7488784697,
+    7488784698,
+    7488784699,
+    7488784700,
+    7488784701,
+    7488784702,
+    7488784703,
+    7488784696
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center Ramankari",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "phone": "+91-4772707731",
+    "ref": "1240"
+  }
+},
+{
+  "type": "way",
+  "id": 800692178,
+  "center": {
+    "lat": 9.2936839,
+    "lon": 76.4633706
+  },
+  "nodes": [
+    7489006640,
+    7489006641,
+    7489006642,
+    7489006643,
+    7489006640
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre Haripad",
+    "operator": "Department of health services",
+    "operator:type": "government",
+    "phone": "+91 479 2404641"
+  }
+},
+{
+  "type": "way",
+  "id": 800762234,
+  "center": {
+    "lat": 9.2799750,
+    "lon": 76.5205993
+  },
+  "nodes": [
+    7489799589,
+    7489799590,
+    7489799591,
+    7489799592,
+    7489799589
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "FHC Chennithala",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "ref": "1289"
+  }
+},
+{
+  "type": "way",
+  "id": 800763817,
+  "center": {
+    "lat": 9.3687081,
+    "lon": 76.5083226
+  },
+  "nodes": [
+    7489795370,
+    7489795371,
+    7489795372,
+    7489795373,
+    7489795370
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Family Health Center Thalavady",
+    "operator": "DEPARTMENT OF HEALTH SERVICES",
+    "operator:type": "government",
+    "ref": "1293"
+  }
+},
+{
+  "type": "way",
+  "id": 800764411,
+  "center": {
+    "lat": 9.2788516,
+    "lon": 76.6184456
+  },
+  "nodes": [
+    7489787472,
+    7489787473,
+    7489787474,
+    7489787475,
+    7489787472
+  ],
+  "tags": {
+    "addr:city": "Alappuzha",
+    "addr:country": "IN",
+    "addr:district": "Alappuzha",
+    "addr:postcode": "689126",
+    "addr:state": "Kerala",
+    "addr:street": "Chengannur",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Family Health Centre Ala",
+    "operator": "Department of Health Centre",
+    "operator:type": "government",
+    "ref": "1272"
+  }
+},
+{
+  "type": "way",
+  "id": 801495338,
+  "center": {
+    "lat": 9.2806279,
+    "lon": 76.4771114
+  },
+  "nodes": [
+    7496492139,
+    7496492140,
+    7496492141,
+    7496492142,
+    7496492139
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre, pallipad",
+    "operator": "department of health services",
+    "operator:type": "government",
+    "ref": "1307"
+  }
+},
+{
+  "type": "way",
+  "id": 801507262,
+  "center": {
+    "lat": 9.2572662,
+    "lon": 76.5519097
+  },
+  "nodes": [
+    7496620237,
+    7496620238,
+    7496620239,
+    7496620240,
+    7496620241,
+    7496620242,
+    7496620243,
+    7496620244,
+    7496620245,
+    7496620246,
+    7496620247,
+    7469427045,
+    7496620248,
+    7496620249,
+    7496620250,
+    7496620251,
+    7496620252,
+    7496620253,
+    7496620237
+  ],
+  "tags": {
+    "addr:city": "mavelikara",
+    "addr:street": "Mavelikkara - Kozhencherry Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "District Hospital Mavelikkara",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1290"
+  }
+},
+{
+  "type": "way",
+  "id": 802083428,
+  "center": {
+    "lat": 9.3845759,
+    "lon": 76.5877062
+  },
+  "nodes": [
+    7502488819,
+    7502488824,
+    7502488827,
+    8024408221,
+    7502488819
+  ],
+  "tags": {
+    "addr:district": "Pathanamthitta",
+    "addr:full": "Manjadi",
+    "addr:postcode": "689105",
+    "addr:state": "Kerala",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "optometrist",
+    "name": "Chaithanya Eye Hospital and Research Institute",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 804112491,
+  "center": {
+    "lat": 9.3957115,
+    "lon": 76.6832055
+  },
+  "nodes": [
+    7521125147,
+    7521125148,
+    7521125149,
+    7521125150,
+    7521125147
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre, Thelliyoor",
+    "operator": "Department Of Health Services",
+    "operator:type": "government",
+    "ref": "1206"
+  }
+},
+{
+  "type": "way",
+  "id": 828055787,
+  "center": {
+    "lat": 9.4456164,
+    "lon": 76.6646542
+  },
+  "nodes": [
+    7730429633,
+    7730429630,
+    7730429631,
+    7730429632,
+    7730429633
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 889154557,
+  "center": {
+    "lat": 9.2775130,
+    "lon": 76.5842632
+  },
+  "nodes": [
+    8266318030,
+    8266318031,
+    8266318032,
+    8347354878,
+    8266318033,
+    8266318030
+  ],
+  "tags": {
+    "addr:city": "cheriyanad",
+    "addr:postcode": "689511",
+    "addr:street": "Mavelikkara - Kozhencherry Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjeevani Hospital Kollakadavu"
+  }
+},
+{
+  "type": "way",
+  "id": 896208846,
+  "center": {
+    "lat": 9.2603344,
+    "lon": 76.5968398
+  },
+  "nodes": [
+    8330742553,
+    8330742554,
+    8330742555,
+    8347383511,
+    8330742556,
+    8330742553
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "hospital ground"
+  }
+},
+{
+  "type": "way",
+  "id": 898215147,
+  "center": {
+    "lat": 9.2591278,
+    "lon": 76.5961530
+  },
+  "nodes": [
+    8380289810,
+    8347354862,
+    8347354864,
+    8347354854,
+    8347354860,
+    8347354865,
+    8347354853,
+    8347354863,
+    8347354857,
+    8380289810
+  ],
+  "tags": {
+    "addr:full": "Cheriyanad, Chengannur",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjeevani Multi Speciality Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 898342383,
+  "center": {
+    "lat": 9.4223817,
+    "lon": 76.5664994
+  },
+  "nodes": [
+    8348253881,
+    8348253882,
+    8348253883,
+    8348253884,
+    8348253881
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "description": "HOUSE",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 898544736,
+  "center": {
+    "lat": 9.2877763,
+    "lon": 76.4535570
+  },
+  "nodes": [
+    8349747715,
+    8349747716,
+    8349831617,
+    8349831618,
+    8349831619,
+    8349747715
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "hosp"
+  }
+},
+{
+  "type": "way",
+  "id": 898544905,
+  "center": {
+    "lat": 9.2876442,
+    "lon": 76.4541342
+  },
+  "nodes": [
+    8349822511,
+    8349822512,
+    8349822513,
+    8349822514,
+    8349822511
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 905695195,
+  "center": {
+    "lat": 9.3613638,
+    "lon": 76.5866768
+  },
+  "nodes": [
+    8410815592,
+    8410815593,
+    8410815594,
+    8410815595,
+    8410815592
+  ],
+  "tags": {
+    "addr:city": "kuttoor",
+    "addr:district": "pathanamthitta",
+    "addr:postcode": "689106",
+    "addr:state": "kerala",
+    "addr:street": "Thondara Bridge Across Manimal River",
+    "amenity": "hospital",
+    "health_facility:type": "clinic",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre,Kottoor",
+    "operator": "department of health services",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 905841988,
+  "center": {
+    "lat": 9.3156524,
+    "lon": 76.6680528
+  },
+  "nodes": [
+    8412090598,
+    8412090599,
+    10110932178,
+    10110932177,
+    10110932176,
+    8412090601,
+    8412090598
+  ],
+  "tags": {
+    "addr:city": "pathanamthitta",
+    "addr:postcode": "689504",
+    "addr:state": "kerala",
+    "addr:street": "vallana",
+    "amenity": "hospital",
+    "health_facility:type": "health_centre",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Vallana",
+    "operator": "DHC",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 906240767,
+  "center": {
+    "lat": 9.4249830,
+    "lon": 76.4895859
+  },
+  "nodes": [
+    8415618501,
+    8415618502,
+    8415618503,
+    8415618504,
+    8415618505,
+    8415618506,
+    8415618507,
+    8415618501
+  ],
+  "tags": {
+    "addr:city": "kidangara",
+    "addr:district": "alappuzha",
+    "addr:postcode": "686102",
+    "addr:state": "kerala",
+    "addr:street": "kidangara",
+    "amenity": "hospital",
+    "health_facility:type": "health_centre",
+    "healthcare": "hospital",
+    "name": "Community Health Centre Veliyanad",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1235"
+  }
+},
+{
+  "type": "way",
+  "id": 909079454,
+  "center": {
+    "lat": 9.4496435,
+    "lon": 76.5694491
+  },
+  "nodes": [
+    8440842226,
+    8440842111,
+    8440842257,
+    8440842031,
+    8440842226
+  ],
+  "tags": {
+    "addr:city": "changanasserry",
+    "addr:housenumber": "phc thrickodithanam",
+    "addr:postcode": "686105",
+    "addr:street": "kottamuri",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "primary Health Centre, Thrikkodithanam",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1331",
+    "taluk": "changanacherry"
+  }
+},
+{
+  "type": "way",
+  "id": 921924283,
+  "center": {
+    "lat": 9.4389622,
+    "lon": 76.5915825
+  },
+  "nodes": [
+    8559015922,
+    8559015923,
+    8559015924,
+    8559015925,
+    8559015922
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 921924328,
+  "center": {
+    "lat": 9.4385457,
+    "lon": 76.5914202
+  },
+  "nodes": [
+    8558987948,
+    8558987949,
+    8558987950,
+    8558987951,
+    8558987952,
+    8558987953,
+    8558987948
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 934229424,
+  "center": {
+    "lat": 9.4450860,
+    "lon": 76.5394733
+  },
+  "nodes": [
+    8658601215,
+    8658601216,
+    8658631917,
+    8658631918,
+    8658631919,
+    8658631920,
+    8658631921,
+    8658631922,
+    8658631923,
+    8658631924,
+    8658631925,
+    8658631926,
+    8658631927,
+    8658631928,
+    8658631929,
+    8658601215
+  ],
+  "tags": {
+    "addr:city": "changanacherry",
+    "addr:housenumber": "Taluk Headquaters hospital",
+    "addr:street": "Government Hospital Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Taluk Head Quarters Hospital Changanassery",
+    "operator": "Department of Health and Family Welfare",
+    "operator:type": "government",
+    "ref": "1328"
+  }
+},
+{
+  "type": "way",
+  "id": 934947618,
+  "center": {
+    "lat": 9.4249508,
+    "lon": 76.6568939
+  },
+  "nodes": [
+    8664166434,
+    8664166435,
+    8664166436,
+    8664166437,
+    8664166434
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Health Centre, Thuruthicad"
+  }
+},
+{
+  "type": "way",
+  "id": 937476872,
+  "center": {
+    "lat": 9.3552375,
+    "lon": 76.6300285
+  },
+  "nodes": [
+    8686098905,
+    8686098906,
+    8686098907,
+    8686098908,
+    8686098905
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Family Health Centre, Kizhakke Othera",
+    "ref": "1210"
+  }
+},
+{
+  "type": "way",
+  "id": 944826759,
+  "center": {
+    "lat": 9.3250984,
+    "lon": 76.4609254
+  },
+  "nodes": [
+    8747178517,
+    8747178518,
+    8747178519,
+    8747178520,
+    8747178517
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Family Health Centre, Viyapuram",
+    "ref": "1304"
+  }
+},
+{
+  "type": "way",
+  "id": 953807920,
+  "center": {
+    "lat": 9.3210201,
+    "lon": 76.6157768
+  },
+  "nodes": [
+    8828017133,
+    8343999107,
+    8343999108,
+    8343999109,
+    8828017133
+  ],
+  "tags": {
+    "addr:city": "Chengannur",
+    "addr:housenumber": "Oommen's Eye Hospital, Chengannur",
+    "addr:postcode": "689121",
+    "addr:street": "Temple Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology;vaccination",
+    "name": "Oommen's Eye Hospital Chengannur",
+    "operator": "Private Operator",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 987721201,
+  "center": {
+    "lat": 9.2710504,
+    "lon": 76.5926506
+  },
+  "nodes": [
+    9129697506,
+    9129697507,
+    9129697508,
+    9129697509,
+    9129697506
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "health care facility",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre, Cheriyanad",
+    "ref": "1267"
+  }
+},
+{
+  "type": "way",
+  "id": 1085756135,
+  "center": {
+    "lat": 9.2510571,
+    "lon": 76.5275415
+  },
+  "nodes": [
+    9948791853,
+    9948791854,
+    9948791855,
+    9948791856,
+    9948791857,
+    9948791858,
+    9948791859,
+    9948791860,
+    9948791861,
+    9948791862,
+    9948791853
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sreekantapuram hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1094038446,
+  "center": {
+    "lat": 9.3590648,
+    "lon": 76.5886109
+  },
+  "nodes": [
+    10019982686,
+    10019982687,
+    10019982688,
+    10019982689,
+    10019982690,
+    10019982686
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Centre Kuttoor"
+  }
+},
+{
+  "type": "way",
+  "id": 1095349139,
+  "center": {
+    "lat": 9.3714449,
+    "lon": 76.5204977
+  },
+  "nodes": [
+    10031247172,
+    10031247173,
+    10031247174,
+    10031247175,
+    10031247176,
+    10031247177,
+    10031247172
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Manak Hospital Nedumpuram"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,3377 @@
+[
+ {
+  "seed": 1,
+  "noise": 0.3,
+  "intake": {
+   "reports": 1657,
+   "linked": 1651,
+   "unlinked": 6,
+   "linked_to_exact_segment": 1250
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 493,
+     "wrongly_closed": 628,
+     "detour": 1.74
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 492,
+     "wrongly_closed": 601,
+     "detour": 1.697
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 492,
+     "wrongly_closed": 601,
+     "detour": 1.697
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 520,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 493,
+     "wrongly_closed": 628,
+     "detour": 1.74
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 4,
+     "closed_ok": 392,
+     "wrongly_closed": 280,
+     "detour": 1.113
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 4,
+     "closed_ok": 417,
+     "wrongly_closed": 295,
+     "detour": 1.142
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 520,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 493,
+     "wrongly_closed": 628,
+     "detour": 1.74
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 305,
+     "wrongly_closed": 41,
+     "detour": 1.021
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 346,
+     "wrongly_closed": 52,
+     "detour": 1.021
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 520,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 493,
+     "wrongly_closed": 628,
+     "detour": 1.74
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 264,
+     "wrongly_closed": 35,
+     "detour": 1.021
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 313,
+     "wrongly_closed": 46,
+     "detour": 1.021
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 520,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 493,
+     "wrongly_closed": 628,
+     "detour": 1.74
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 170,
+     "wrongly_closed": 21,
+     "detour": 1.006
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 223,
+     "wrongly_closed": 28,
+     "detour": 1.006
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 520,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 1,
+  "noise": 0.5,
+  "intake": {
+   "reports": 1804,
+   "linked": 1801,
+   "unlinked": 3,
+   "linked_to_exact_segment": 1375
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 767,
+     "detour": 1.56
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 2,
+     "closed_ok": 467,
+     "wrongly_closed": 728,
+     "detour": 1.535
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 2,
+     "closed_ok": 467,
+     "wrongly_closed": 728,
+     "detour": 1.535
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 767,
+     "detour": 1.56
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 3,
+     "closed_ok": 371,
+     "wrongly_closed": 330,
+     "detour": 1.14
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 2,
+     "closed_ok": 397,
+     "wrongly_closed": 361,
+     "detour": 1.148
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 767,
+     "detour": 1.56
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 285,
+     "wrongly_closed": 59,
+     "detour": 1.004
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 330,
+     "wrongly_closed": 74,
+     "detour": 1.004
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 767,
+     "detour": 1.56
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 252,
+     "wrongly_closed": 48,
+     "detour": 1.004
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 303,
+     "wrongly_closed": 60,
+     "detour": 1.004
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 767,
+     "detour": 1.56
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 154,
+     "wrongly_closed": 29,
+     "detour": 1.003
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 210,
+     "wrongly_closed": 39,
+     "detour": 1.003
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 1,
+  "noise": 0.7,
+  "intake": {
+   "reports": 1942,
+   "linked": 1939,
+   "unlinked": 3,
+   "linked_to_exact_segment": 1448
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 898,
+     "detour": 1.912
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 5,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 844,
+     "detour": 1.872
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 5,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 844,
+     "detour": 1.872
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 474,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 898,
+     "detour": 1.912
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 356,
+     "wrongly_closed": 383,
+     "detour": 1.318
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 382,
+     "wrongly_closed": 415,
+     "detour": 1.348
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 474,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 898,
+     "detour": 1.912
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 266,
+     "wrongly_closed": 59,
+     "detour": 1.046
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 309,
+     "wrongly_closed": 74,
+     "detour": 1.046
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 474,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 898,
+     "detour": 1.912
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 221,
+     "wrongly_closed": 43,
+     "detour": 1.033
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 273,
+     "wrongly_closed": 58,
+     "detour": 1.033
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 474,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 456,
+     "wrongly_closed": 898,
+     "detour": 1.912
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 138,
+     "wrongly_closed": 21,
+     "detour": 1.029
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 185,
+     "wrongly_closed": 34,
+     "detour": 1.029
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 474,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 2,
+  "noise": 0.3,
+  "intake": {
+   "reports": 1635,
+   "linked": 1632,
+   "unlinked": 3,
+   "linked_to_exact_segment": 1233
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 618,
+     "detour": 1.383
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 583,
+     "detour": 1.376
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 583,
+     "detour": 1.376
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 498,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 618,
+     "detour": 1.383
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 2,
+     "closed_ok": 371,
+     "wrongly_closed": 280,
+     "detour": 1.151
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 401,
+     "wrongly_closed": 290,
+     "detour": 1.151
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 498,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 618,
+     "detour": 1.383
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 2,
+     "closed_ok": 304,
+     "wrongly_closed": 42,
+     "detour": 1.01
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 2,
+     "closed_ok": 343,
+     "wrongly_closed": 52,
+     "detour": 1.01
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 498,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 618,
+     "detour": 1.383
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 261,
+     "wrongly_closed": 34,
+     "detour": 1.005
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 303,
+     "wrongly_closed": 43,
+     "detour": 1.005
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 498,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 618,
+     "detour": 1.383
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 169,
+     "wrongly_closed": 19,
+     "detour": 1.001
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 216,
+     "wrongly_closed": 27,
+     "detour": 1.001
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 498,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 2,
+  "noise": 0.5,
+  "intake": {
+   "reports": 1778,
+   "linked": 1774,
+   "unlinked": 4,
+   "linked_to_exact_segment": 1355
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 8,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 730,
+     "detour": 1.548
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 687,
+     "detour": 1.535
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 687,
+     "detour": 1.535
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 479,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 8,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 730,
+     "detour": 1.548
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 361,
+     "wrongly_closed": 326,
+     "detour": 1.288
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 393,
+     "wrongly_closed": 341,
+     "detour": 1.289
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 479,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 8,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 730,
+     "detour": 1.548
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 287,
+     "wrongly_closed": 63,
+     "detour": 1.173
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 336,
+     "wrongly_closed": 74,
+     "detour": 1.173
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 479,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 8,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 730,
+     "detour": 1.548
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 243,
+     "wrongly_closed": 48,
+     "detour": 1.06
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 294,
+     "wrongly_closed": 56,
+     "detour": 1.06
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 479,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 8,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 730,
+     "detour": 1.548
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 5,
+     "closed_ok": 147,
+     "wrongly_closed": 26,
+     "detour": 1.005
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 5,
+     "closed_ok": 207,
+     "wrongly_closed": 31,
+     "detour": 1.005
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 479,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 2,
+  "noise": 0.7,
+  "intake": {
+   "reports": 1957,
+   "linked": 1955,
+   "unlinked": 2,
+   "linked_to_exact_segment": 1465
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 467,
+     "wrongly_closed": 885,
+     "detour": 1.519
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 835,
+     "detour": 1.504
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 835,
+     "detour": 1.504
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 485,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 467,
+     "wrongly_closed": 885,
+     "detour": 1.519
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 357,
+     "wrongly_closed": 406,
+     "detour": 1.262
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 390,
+     "wrongly_closed": 434,
+     "detour": 1.262
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 485,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 467,
+     "wrongly_closed": 885,
+     "detour": 1.519
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 282,
+     "wrongly_closed": 70,
+     "detour": 1.032
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 318,
+     "wrongly_closed": 87,
+     "detour": 1.047
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 485,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 467,
+     "wrongly_closed": 885,
+     "detour": 1.519
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 231,
+     "wrongly_closed": 63,
+     "detour": 1.026
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 278,
+     "wrongly_closed": 80,
+     "detour": 1.039
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 485,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 467,
+     "wrongly_closed": 885,
+     "detour": 1.519
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 141,
+     "wrongly_closed": 35,
+     "detour": 1.003
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 187,
+     "wrongly_closed": 43,
+     "detour": 1.003
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 485,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 3,
+  "noise": 0.3,
+  "intake": {
+   "reports": 1590,
+   "linked": 1586,
+   "unlinked": 4,
+   "linked_to_exact_segment": 1235
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 619,
+     "detour": 1.372
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 596,
+     "detour": 1.371
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 596,
+     "detour": 1.371
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 472,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 619,
+     "detour": 1.372
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 2,
+     "closed_ok": 365,
+     "wrongly_closed": 284,
+     "detour": 1.158
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 2,
+     "closed_ok": 395,
+     "wrongly_closed": 303,
+     "detour": 1.158
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 472,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 619,
+     "detour": 1.372
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 2,
+     "closed_ok": 297,
+     "wrongly_closed": 45,
+     "detour": 1.018
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 2,
+     "closed_ok": 350,
+     "wrongly_closed": 55,
+     "detour": 1.018
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 472,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 619,
+     "detour": 1.372
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 260,
+     "wrongly_closed": 38,
+     "detour": 1.017
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 319,
+     "wrongly_closed": 47,
+     "detour": 1.017
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 472,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 469,
+     "wrongly_closed": 619,
+     "detour": 1.372
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 168,
+     "wrongly_closed": 16,
+     "detour": 1.001
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 234,
+     "wrongly_closed": 21,
+     "detour": 1.001
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 472,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 3,
+  "noise": 0.5,
+  "intake": {
+   "reports": 1777,
+   "linked": 1774,
+   "unlinked": 3,
+   "linked_to_exact_segment": 1351
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 751,
+     "detour": 1.714
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 707,
+     "detour": 1.631
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 707,
+     "detour": 1.631
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 751,
+     "detour": 1.714
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 364,
+     "wrongly_closed": 351,
+     "detour": 1.236
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 2,
+     "closed_ok": 398,
+     "wrongly_closed": 373,
+     "detour": 1.239
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 751,
+     "detour": 1.714
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 2,
+     "closed_ok": 280,
+     "wrongly_closed": 55,
+     "detour": 1.032
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 2,
+     "closed_ok": 329,
+     "wrongly_closed": 65,
+     "detour": 1.031
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 751,
+     "detour": 1.714
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 236,
+     "wrongly_closed": 50,
+     "detour": 1.032
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 286,
+     "wrongly_closed": 60,
+     "detour": 1.031
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 480,
+     "wrongly_closed": 751,
+     "detour": 1.714
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 6,
+     "closed_ok": 142,
+     "wrongly_closed": 29,
+     "detour": 1.004
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 6,
+     "closed_ok": 202,
+     "wrongly_closed": 34,
+     "detour": 1.004
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 3,
+  "noise": 0.7,
+  "intake": {
+   "reports": 1978,
+   "linked": 1976,
+   "unlinked": 2,
+   "linked_to_exact_segment": 1498
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 894,
+     "detour": 1.635
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 836,
+     "detour": 1.62
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 836,
+     "detour": 1.62
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 894,
+     "detour": 1.635
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 2,
+     "closed_ok": 365,
+     "wrongly_closed": 425,
+     "detour": 1.203
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 4,
+     "missed_cutoffs": 1,
+     "closed_ok": 396,
+     "wrongly_closed": 455,
+     "detour": 1.217
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 894,
+     "detour": 1.635
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 285,
+     "wrongly_closed": 66,
+     "detour": 1.041
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 329,
+     "wrongly_closed": 82,
+     "detour": 1.044
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 894,
+     "detour": 1.635
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 241,
+     "wrongly_closed": 53,
+     "detour": 1.017
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 294,
+     "wrongly_closed": 69,
+     "detour": 1.017
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 469,
+     "wrongly_closed": 894,
+     "detour": 1.635
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 157,
+     "wrongly_closed": 29,
+     "detour": 1.001
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 221,
+     "wrongly_closed": 40,
+     "detour": 1.001
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 488,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 4,
+  "noise": 0.3,
+  "intake": {
+   "reports": 1616,
+   "linked": 1610,
+   "unlinked": 6,
+   "linked_to_exact_segment": 1217
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 610,
+     "detour": 1.37
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 585,
+     "detour": 1.33
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 585,
+     "detour": 1.33
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 473,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 610,
+     "detour": 1.37
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 377,
+     "wrongly_closed": 265,
+     "detour": 1.1
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 406,
+     "wrongly_closed": 277,
+     "detour": 1.1
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 473,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 610,
+     "detour": 1.37
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 295,
+     "wrongly_closed": 41,
+     "detour": 1.033
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 337,
+     "wrongly_closed": 47,
+     "detour": 1.033
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 473,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 610,
+     "detour": 1.37
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 248,
+     "wrongly_closed": 31,
+     "detour": 1.027
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 294,
+     "wrongly_closed": 36,
+     "detour": 1.026
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 473,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 2,
+     "closed_ok": 477,
+     "wrongly_closed": 610,
+     "detour": 1.37
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 15,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 170,
+     "wrongly_closed": 17,
+     "detour": 1.026
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 227,
+     "wrongly_closed": 19,
+     "detour": 1.025
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 3,
+     "closed_ok": 473,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 4,
+  "noise": 0.5,
+  "intake": {
+   "reports": 1818,
+   "linked": 1811,
+   "unlinked": 7,
+   "linked_to_exact_segment": 1358
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 746,
+     "detour": 2.023
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 709,
+     "detour": 1.995
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 7,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 709,
+     "detour": 1.995
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 482,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 746,
+     "detour": 2.023
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 391,
+     "wrongly_closed": 321,
+     "detour": 1.494
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 414,
+     "wrongly_closed": 341,
+     "detour": 1.494
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 482,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 746,
+     "detour": 2.023
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 307,
+     "wrongly_closed": 58,
+     "detour": 1.02
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 350,
+     "wrongly_closed": 68,
+     "detour": 1.017
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 482,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 746,
+     "detour": 2.023
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 15,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 254,
+     "wrongly_closed": 45,
+     "detour": 1.013
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 300,
+     "wrongly_closed": 54,
+     "detour": 1.013
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 482,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 9,
+     "missed_cutoffs": 1,
+     "closed_ok": 483,
+     "wrongly_closed": 746,
+     "detour": 2.023
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 14,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 163,
+     "wrongly_closed": 29,
+     "detour": 1.013
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 5,
+     "closed_ok": 216,
+     "wrongly_closed": 36,
+     "detour": 1.013
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 482,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 4,
+  "noise": 0.7,
+  "intake": {
+   "reports": 1989,
+   "linked": 1981,
+   "unlinked": 8,
+   "linked_to_exact_segment": 1488
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 887,
+     "detour": 1.859
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 837,
+     "detour": 1.838
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 10,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 837,
+     "detour": 1.838
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 0,
+     "closed_ok": 495,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 887,
+     "detour": 1.859
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 384,
+     "wrongly_closed": 382,
+     "detour": 1.481
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 411,
+     "wrongly_closed": 404,
+     "detour": 1.485
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 0,
+     "closed_ok": 495,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 887,
+     "detour": 1.859
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 285,
+     "wrongly_closed": 71,
+     "detour": 1.058
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 329,
+     "wrongly_closed": 83,
+     "detour": 1.059
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 0,
+     "closed_ok": 495,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 887,
+     "detour": 1.859
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 235,
+     "wrongly_closed": 54,
+     "detour": 1.023
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 5,
+     "closed_ok": 286,
+     "wrongly_closed": 63,
+     "detour": 1.02
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 0,
+     "closed_ok": 495,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 1,
+     "closed_ok": 493,
+     "wrongly_closed": 887,
+     "detour": 1.859
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 15,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 6,
+     "closed_ok": 140,
+     "wrongly_closed": 30,
+     "detour": 1.013
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 15,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 6,
+     "closed_ok": 196,
+     "wrongly_closed": 37,
+     "detour": 1.013
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 3,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 0,
+     "closed_ok": 495,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 5,
+  "noise": 0.3,
+  "intake": {
+   "reports": 1649,
+   "linked": 1646,
+   "unlinked": 3,
+   "linked_to_exact_segment": 1226
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 623,
+     "detour": 1.487
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 594,
+     "detour": 1.433
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 594,
+     "detour": 1.433
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 491,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 623,
+     "detour": 1.487
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 377,
+     "wrongly_closed": 277,
+     "detour": 1.199
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 410,
+     "wrongly_closed": 296,
+     "detour": 1.197
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 491,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 623,
+     "detour": 1.487
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 305,
+     "wrongly_closed": 50,
+     "detour": 1.013
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 351,
+     "wrongly_closed": 63,
+     "detour": 1.013
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 491,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 623,
+     "detour": 1.487
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 11,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 259,
+     "wrongly_closed": 43,
+     "detour": 1.008
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 307,
+     "wrongly_closed": 56,
+     "detour": 1.008
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 491,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 1,
+     "closed_ok": 485,
+     "wrongly_closed": 623,
+     "detour": 1.487
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 4,
+     "closed_ok": 174,
+     "wrongly_closed": 26,
+     "detour": 1.005
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 225,
+     "wrongly_closed": 35,
+     "detour": 1.005
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 4,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 2,
+     "closed_ok": 491,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 5,
+  "noise": 0.5,
+  "intake": {
+   "reports": 1832,
+   "linked": 1830,
+   "unlinked": 2,
+   "linked_to_exact_segment": 1361
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 734,
+     "detour": 1.722
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 693,
+     "detour": 1.668
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 693,
+     "detour": 1.668
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 480,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 734,
+     "detour": 1.722
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 2,
+     "closed_ok": 372,
+     "wrongly_closed": 324,
+     "detour": 1.268
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 5,
+     "missed_cutoffs": 2,
+     "closed_ok": 408,
+     "wrongly_closed": 341,
+     "detour": 1.291
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 480,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 734,
+     "detour": 1.722
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 308,
+     "wrongly_closed": 66,
+     "detour": 1.131
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 353,
+     "wrongly_closed": 86,
+     "detour": 1.133
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 480,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 734,
+     "detour": 1.722
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 268,
+     "wrongly_closed": 57,
+     "detour": 1.131
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 322,
+     "wrongly_closed": 78,
+     "detour": 1.133
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 480,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 8,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 1,
+     "closed_ok": 466,
+     "wrongly_closed": 734,
+     "detour": 1.722
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 5,
+     "closed_ok": 162,
+     "wrongly_closed": 32,
+     "detour": 1.126
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 13,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 217,
+     "wrongly_closed": 46,
+     "detour": 1.128
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 6,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 1,
+     "closed_ok": 480,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ },
+ {
+  "seed": 5,
+  "noise": 0.7,
+  "intake": {
+   "reports": 2009,
+   "linked": 2003,
+   "unlinked": 6,
+   "linked_to_exact_segment": 1487
+  },
+  "n_truth": 940,
+  "by_threshold": {
+   "0.4": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 867,
+     "detour": 1.601
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 815,
+     "detour": 1.523
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 815,
+     "detour": 1.523
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.6": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 867,
+     "detour": 1.601
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 3,
+     "closed_ok": 383,
+     "wrongly_closed": 376,
+     "detour": 1.35
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 6,
+     "missed_cutoffs": 2,
+     "closed_ok": 419,
+     "wrongly_closed": 406,
+     "detour": 1.376
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "0.8": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 867,
+     "detour": 1.601
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 4,
+     "closed_ok": 291,
+     "wrongly_closed": 73,
+     "detour": 1.053
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 3,
+     "missed_cutoffs": 3,
+     "closed_ok": 349,
+     "wrongly_closed": 96,
+     "detour": 1.053
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.0": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 867,
+     "detour": 1.601
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 4,
+     "closed_ok": 245,
+     "wrongly_closed": 59,
+     "detour": 1.024
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 9,
+     "false_cutoffs": 2,
+     "missed_cutoffs": 3,
+     "closed_ok": 306,
+     "wrongly_closed": 82,
+     "detour": 1.024
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   },
+   "1.2": {
+    "static map (no reports)": {
+     "unsafe_routes": 17,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 7,
+     "closed_ok": 0,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    },
+    "trust every report": {
+     "unsafe_routes": 5,
+     "false_cutoffs": 11,
+     "missed_cutoffs": 2,
+     "closed_ok": 490,
+     "wrongly_closed": 867,
+     "detour": 1.601
+    },
+    "Lifeline (corroborated)": {
+     "unsafe_routes": 12,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 5,
+     "closed_ok": 148,
+     "wrongly_closed": 29,
+     "detour": 1.011
+    },
+    "Lifeline + graph propagation": {
+     "unsafe_routes": 10,
+     "false_cutoffs": 1,
+     "missed_cutoffs": 3,
+     "closed_ok": 199,
+     "wrongly_closed": 42,
+     "detour": 1.011
+    },
+    "oracle (knows every reported flood)": {
+     "unsafe_routes": 7,
+     "false_cutoffs": 0,
+     "missed_cutoffs": 4,
+     "closed_ok": 494,
+     "wrongly_closed": 0,
+     "detour": 1.0
+    }
+   }
+  },
+  "villages": 109,
+  "truly_cut_off": 7
+ }
+]
