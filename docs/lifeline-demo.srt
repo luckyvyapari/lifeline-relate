@@ -1,0 +1,83 @@
+1
+00:00:00,100 --> 00:00:04,738
+When a flood cuts the phone network, field reports arrive as scattered messages.
+
+2
+00:00:04,788 --> 00:00:09,250
+Lifeline turns them into one Relate graph that AI agents can trust and query.
+
+3
+00:00:10,000 --> 00:00:13,577
+Trust every report, and one rumour closes a road forever.
+
+4
+00:00:13,627 --> 00:00:16,823
+Trust nothing, and the truck drives into the water.
+
+5
+00:00:16,873 --> 00:00:20,450
+The answer is corroboration, and that is a graph problem.
+
+6
+00:00:21,200 --> 00:00:32,550
+The graph holds real roads for the Chengannur and Pamba area in Kerala: twenty thousand road segments, a hundred and nine villages, a hundred and sixty six hospitals, and over eighteen hundred field reports.
+
+7
+00:00:33,300 --> 00:00:37,189
+Everything runs from one Relate file, with no server and no API key.
+
+8
+00:00:37,239 --> 00:00:43,850
+The tour shows the belief state, the six villages with no passable route to a hospital, and the best single repair.
+
+9
+00:00:44,600 --> 00:00:49,396
+On the map, the first view is the true flood, simulated on real roads.
+
+10
+00:00:49,446 --> 00:00:51,750
+Seven villages are really cut off.
+
+11
+00:00:52,500 --> 00:00:58,150
+Trusting every report closes over seven hundred dry roads, and wrongly cuts off seven villages.
+
+12
+00:00:58,900 --> 00:01:06,850
+Lifeline's corroboration rule is much closer, with one wrong call and two misses, and marks rumours as verify first instead of closing them.
+
+13
+00:01:07,600 --> 00:01:17,244
+On fifteen held-out runs, Lifeline cuts unsafe routes by forty-seven percent against a normal map, and wrongly cuts off four times fewer villages than trusting everything.
+
+14
+00:01:17,294 --> 00:01:21,950
+The limit is honest: about half of real flooded roads are never reported by anyone.
+
+15
+00:01:22,700 --> 00:01:28,304
+Agents query it through Relate's own MCP server, and every answer comes with receipts.
+
+16
+00:01:28,354 --> 00:01:34,878
+Dispatch uses a uniqueness constraint: eight agents raced for three villages, and exactly three won.
+
+17
+00:01:34,928 --> 00:01:36,850
+No village was sent two teams.
+
+18
+00:01:37,600 --> 00:01:47,385
+Lifeline uses Relate's geospatial queries, Cypher aggregation, transactions, constraints, full-text search, and MCP, all in one portable file.
+
+19
+00:01:47,435 --> 00:01:49,879
+The flood and reports are simulated.
+
+20
+00:01:49,929 --> 00:01:51,472
+Built with Claude Code.
+
+21
+00:01:51,522 --> 00:01:53,550
+Code and README are on GitHub.
