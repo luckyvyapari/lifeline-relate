@@ -12,7 +12,9 @@ Built for the **Relate by Neo4j Hackathon** ("Context, connected"). One Relate f
 
 ## Demo video (1 min 54 s)
 
-[`docs/lifeline-demo.mp4`](docs/lifeline-demo.mp4): problem, graph model, judge tour, the three map views, held-out results, agent receipts and the dispatch race. Every number and screen in it comes from this repo (`video/make_video.py` regenerates it; the narration is synthesised with Piper and the CC0 `en_US-joe-medium` voice, no music, no third-party images).
+**Watch on YouTube:** https://youtu.be/22F_lsRg4LQ
+
+File in the repo: [`docs/lifeline-demo.mp4`](docs/lifeline-demo.mp4): problem, graph model, judge tour, the three map views, held-out results, agent receipts and the dispatch race. Every number and screen in it comes from this repo (`video/make_video.py` regenerates it; the narration is synthesised with Piper and the CC0 `en_US-joe-medium` voice, no music, no third-party images).
 
 ## Use case
 

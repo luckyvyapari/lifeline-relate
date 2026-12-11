@@ -12,7 +12,7 @@ Hackathon: https://relate.devpost.com/ . **Deadline: Fri 11 Dec 2026, 6:00 PM PS
 | Project title and description | Text below | Met |
 | Setup instructions a judge can run | README "Setup and run"; tested from a clean clone | Met |
 | Demo: video up to 2 min, or working demo link, plus screenshots | `docs/lifeline-demo.mp4` (1:54), `docs/img/*.jpg`, `docs/map.html` | Met after upload (see below) |
-| Video accessible without login or payment | Upload to YouTube as Unlisted or Public, or Loom public | **Needs upload** |
+| Video accessible without login or payment | Upload to YouTube as Unlisted or Public, or Loom public | Met: https://youtu.be/22F_lsRg4LQ |
 | Video is your own work (filming, editing, graphics), music/images used with permission | No music, no third-party assets; made by the author's directed AI tooling | See note |
 | Statement of Product capabilities, third-party tools, AI tools | README "Built with" | Met |
 | LLM provider, model, and where a judge enters their key | README "LLM/provider note": no LLM is called; optional agent via MCP, key lives in the client | Met |
