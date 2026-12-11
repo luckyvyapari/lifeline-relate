@@ -8,7 +8,7 @@ Built for the **Relate by Neo4j Hackathon** ("Context, connected"). One Relate f
 |---|---|---|
 | ![truth](docs/img/map-truth.jpg) 7 villages really cut off | ![trust](docs/img/map-trust-every-report.jpg) 13 declared cut off (**7 wrongly**, 1 missed), 736 roads wrongly closed | ![lifeline](docs/img/map-lifeline.jpg) 6 declared cut off (**1 wrongly**, 2 missed), "verify first" rumours in amber |
 
-Open [`docs/map.html`](docs/map.html) in any browser (offline, no tiles) and switch between the four views of the same flood.
+**Live map:** https://luckyvyapari.github.io/lifeline-relate/map.html (also [`docs/map.html`](docs/map.html), works offline, no tiles). Switch between the four views of the same flood.
 
 ## Demo video (1 min 53 s)
 
@@ -109,7 +109,7 @@ Held-out evaluation: **15 runs** (seeds 1-5 x report-noise 0.3/0.5/0.7) x 109 vi
 Prerequisites: Python 3.10+ (tested 3.14), macOS or Linux. **No API key, no network needed.** Optional: the `relate` CLI.
 
 ```bash
-git clone <this repo> && cd lifeline
+git clone https://github.com/luckyvyapari/lifeline-relate && cd lifeline-relate
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt            # relate-db (Python wheel, embedded), pytest
 

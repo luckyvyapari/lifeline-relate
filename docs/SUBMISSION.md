@@ -7,8 +7,8 @@ Hackathon: https://relate.devpost.com/ . **Deadline: Fri 11 Dec 2026, 6:00 PM PS
 | Requirement | Where it is met | Status |
 |---|---|---|
 | Started on or after 11 Nov 2026, new project | First commit in this repo is dated Dec 2026; no earlier code reused | Met |
-| Public GitHub repo | Create `lifeline-relate`, public | **Needs publish** |
-| Repo topic `relate` | Add on GitHub (Settings, or `gh repo edit --add-topic relate`) | **Needs publish** |
+| Public GitHub repo | https://github.com/luckyvyapari/lifeline-relate (public) | Met |
+| Repo topic `relate` | Added (plus `relate-neo4j-hackathon`) | Met |
 | Project title and description | Text below | Met |
 | Setup instructions a judge can run | README "Setup and run"; tested from a clean clone | Met |
 | Demo: video up to 2 min, or working demo link, plus screenshots | `docs/lifeline-demo.mp4` (1:53), `docs/img/*.jpg`, `docs/map.html` | Met after upload (see below) |
@@ -26,7 +26,7 @@ Hackathon: https://relate.devpost.com/ . **Deadline: Fri 11 Dec 2026, 6:00 PM PS
 
 ## How to submit (about 10 minutes)
 
-1. Push the repo: public, topic `relate`. (Ask me and I do it as luckyvyapari.)
+1. Done: repo https://github.com/luckyvyapari/lifeline-relate , live map https://luckyvyapari.github.io/lifeline-relate/map.html
 2. Upload `docs/lifeline-demo.mp4` to YouTube (Unlisted is fine; no login needed to watch). Copy the URL.
 3. Open https://relate.devpost.com/ , click **Join Hackathon** if it still shows (you are registered), then **Start a project** (My hackathon projects).
 4. Fill the form with the text below. Add the repo URL, the video URL, and upload 3 images: `docs/img/map-truth.jpg`, `docs/img/map-trust-every-report.jpg`, `docs/img/map-lifeline.jpg`.
