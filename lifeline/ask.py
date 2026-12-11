@@ -11,6 +11,11 @@ def cut_off(db, g=None):
 
 def route(db, village, g=None, with_receipts=True):
     g = g or plan.load(db)
+    names = [v["name"] for v in g["vill"]]
+    if village not in names:
+        import difflib
+        return {"village": village, "error": "unknown village",
+                "did_you_mean": difflib.get_close_matches(village, names, n=3, cutoff=0.5)}
     blocked = {i for i, s in g["segs"].items() if s["status"] == "closed"}
     a = plan.village_access(g, blocked).get(village)
     if a is None:
@@ -52,6 +57,18 @@ def why_closed(db, seg_id):
 
 def find_reports(db, query, limit=5):
     """Full-text search over raw field reports (Relate FULLTEXT index + SEARCH clause)."""
+    query = " ".join(query.split())
+    if not query:
+        return []
+    try:
+        return _search(db, query, limit)
+    except Exception:
+        # the full-text parser rejects stray operators like an unbalanced "("; retry with plain words
+        plain = " ".join(w for w in "".join(c if c.isalnum() or c.isspace() else " " for c in query).split())
+        return _search(db, plain, limit) if plain else []
+
+
+def _search(db, query, limit):
     return list(db.execute(
         "MATCH (r:Report) SEARCH r IN (FULLTEXT INDEX report_text FOR $q LIMIT $n) SCORE AS score "
         "MATCH (r)-[:ABOUT]->(s:Segment), (r)-[:BY]->(src:Source) "

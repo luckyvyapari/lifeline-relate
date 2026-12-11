@@ -14,15 +14,16 @@ button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .big{font-size:26px;font-weight:600}.red{color:var(--red)}.grn{color:var(--grn)}
 table{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:3px 4px;text-align:left;border-bottom:1px solid var(--line)}
 main{flex:1;position:relative}canvas{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:800px){body{flex-direction:column;height:auto;min-height:100vh}aside{width:100%;border-right:0;border-bottom:1px solid var(--line)}main{height:70vh;flex:none}}
 #tip{position:absolute;pointer-events:none;background:#1d1d1f;color:#fff;padding:6px 9px;border-radius:6px;font-size:12px;display:none;max-width:260px}
 </style></head><body>
 <aside>
-<h1>Lifeline</h1><p class="s">Simulated Pamba flood on real OpenStreetMap roads. Every view below is the same flood and the same field reports.</p>
+<h1>Lifeline</h1><p class="s">Simulated river flood (Pamba, Achenkovil, Manimala, Varattar) on real OpenStreetMap roads. Every view below is the same flood and the same field reports.</p>
 <div class="tabs" id="tabs"></div>
 <div class="k"><span><i style="background:#d70015"></i>closed</span><span><i style="background:#b25e00"></i>rumour</span><span><i style="background:#b8b8be"></i>open</span><span style="color:#d70015">&#9679; cut-off village</span><span style="color:#1b873f">+ hospital</span></div>
 <div class="card" id="stat"></div>
 <div class="card"><b>How to read</b><br><span id="expl" style="color:#6e6e73"></span></div>
-<div style="font-size:12px;color:#6e6e73">Decision-support demo with synthetic reports. Not an emergency system. Source: github.com/lifeline-relate (see README).</div>
+<div style="font-size:12px;color:#6e6e73">Decision-support demo with synthetic reports. Not an emergency system. Data: OpenStreetMap contributors (ODbL). Built on Relate by Neo4j.</div>
 </aside>
 <main><canvas id="c"></canvas><div id="tip"></div></main>
 <script>
@@ -42,14 +43,14 @@ function draw(){fit();cx.clearRect(0,0,W,H);const closed=new Set(D.flags[cur]),r
 Object.keys(V).forEach(k=>document.getElementById("t_"+k).className=k===cur?"on":"");
 const order=[0,1,2];for(const pass of order){D.segs.forEach((s,i)=>{const c=closed.has(i),r=rum.has(i);if(pass===0&&(c||r))return;if(pass===1&&!r)return;if(pass===2&&!c)return;
 cx.beginPath();cx.moveTo(X(s[1]),Y(s[0]));cx.lineTo(X(s[3]),Y(s[2]));cx.strokeStyle=c?"#d70015":r?"#b25e00":"#c8c8ce";cx.lineWidth=(s[4]%4+(c||r?1.2:0.4))*devicePixelRatio*(s[4]>=4?1.4:1);cx.stroke()})}
-const acc=D.access[cur],tr=D.access.truth;let cut=0,falsecut=0,unsafeSeen=0;
+const acc=D.access[cur],tr=D.access.truth;let cut=0,falsecut=0,missed=0;
 D.hospitals.forEach(h=>{cx.fillStyle="#1b873f";const x=X(h.lo),y=Y(h.la),r=3*devicePixelRatio;cx.fillRect(x-r,y-0.8*devicePixelRatio,2*r,1.6*devicePixelRatio);cx.fillRect(x-0.8*devicePixelRatio,y-r,1.6*devicePixelRatio,2*r)});
-D.villages.forEach(v=>{const a=acc[v.n];const isCut=a===null;if(isCut)cut++;if(isCut&&tr[v.n]!==null)falsecut++;
+D.villages.forEach(v=>{const a=acc[v.n];const isCut=a===null;if(isCut)cut++;if(isCut&&tr[v.n]!==null)falsecut++;if(!isCut&&tr[v.n]===null)missed++;
 cx.beginPath();cx.arc(X(v.lo),Y(v.la),(isCut?5:2.6)*devicePixelRatio,0,7);cx.fillStyle=isCut?"#d70015":"#0071e3";cx.fill();if(isCut){cx.lineWidth=2*devicePixelRatio;cx.strokeStyle="#fff";cx.stroke()}});
 const nc=closed.size;const trueClosed=D.flags.truth.filter(i=>closed.has(i)).length;
 document.getElementById("stat").innerHTML="<div class='big "+(cut?"red":"grn")+"'>"+cut+" villages cut off</div>"+
 "<div>"+nc+" road segments closed in this view</div><div style='color:#6e6e73'>of those, "+(cur==="truth"?"all real":trueClosed+" are really flooded, "+(nc-trueClosed)+" are wrongly closed")+"</div>"+
-(cur!=="truth"?"<div style='margin-top:6px'>Really cut off: "+Object.values(tr).filter(x=>x===null).length+". Wrongly declared cut off: <b class='"+(falsecut?"red":"grn")+"'>"+falsecut+"</b></div>":"");
+(cur!=="truth"?"<div style='margin-top:6px'>Really cut off: "+Object.values(tr).filter(x=>x===null).length+"<br>Wrongly declared cut off: <b class='"+(falsecut?"red":"grn")+"'>"+falsecut+"</b><br>Cut-offs missed (told 'reachable'): <b class='"+(missed?"red":"grn")+"'>"+missed+"</b></div>":"");
 document.getElementById("expl").textContent=V[cur][1]}
 cv.onmousemove=e=>{const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*devicePixelRatio,my=(e.clientY-r.top)*devicePixelRatio;let best=null,bd=14*devicePixelRatio;
 D.villages.forEach(v=>{const d=Math.hypot(X(v.lo)-mx,Y(v.la)-my);if(d<bd){bd=d;best=v}});

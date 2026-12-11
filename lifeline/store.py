@@ -21,13 +21,13 @@ def batches(xs, n=2000):
         yield xs[i:i + n]
 
 
-def open_db(path, wait=15.0):
+def open_db(path, wait=15.0, read_only=False):
     """Open a store; Relate allows ONE writer per file, so wait briefly if another process is closing it."""
     import time
     end = time.time() + wait
     while True:
         try:
-            return relate.connect(path)
+            return relate.connect(path, read_only=True) if read_only else relate.connect(path)
         except relate.exceptions.OperationalError as e:
             if "locked" not in str(e) or time.time() > end:
                 raise

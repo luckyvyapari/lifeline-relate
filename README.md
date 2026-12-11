@@ -6,7 +6,7 @@ Built for the **Relate by Neo4j Hackathon** ("Context, connected"). One Relate f
 
 | Ground truth (simulated flood) | "Trust every report" | **Lifeline** |
 |---|---|---|
-| ![truth](docs/img/map-truth.jpg) 7 villages really cut off | ![trust](docs/img/map-trust-every-report.jpg) 13 declared cut off, **7 wrongly**, 736 roads wrongly closed | ![lifeline](docs/img/map-lifeline.jpg) 6 declared cut off, **1 wrongly**, "verify first" rumours in amber |
+| ![truth](docs/img/map-truth.jpg) 7 villages really cut off | ![trust](docs/img/map-trust-every-report.jpg) 13 declared cut off (**7 wrongly**, 1 missed), 736 roads wrongly closed | ![lifeline](docs/img/map-lifeline.jpg) 6 declared cut off (**1 wrongly**, 2 missed), "verify first" rumours in amber |
 
 Open [`docs/map.html`](docs/map.html) in any browser (offline, no tiles) and switch between the four views of the same flood.
 
@@ -21,9 +21,9 @@ Agents make both worse: an LLM summarising raw messages will confidently invent 
 
 **The relationships that matter** are not in any single message: *report -> segment*, *report -> source (and how much to believe it)*, *segment -> junction -> segment* (is there still a way through?), *village -> hospital*, *mission -> village* (has someone already been sent?). That is a graph, and the answer to every operational question is a path in it.
 
-Lifeline keeps the situation picture in one Relate graph on real OpenStreetMap roads of the Chengannur-Pamba area in Kerala (the 2018 flood region): **16,822 junctions, 20,114 road segments (685 bridge segments), 109 villages, 166 hospitals, ~1,800 field reports.**
+Lifeline keeps the situation picture in one Relate graph on real OpenStreetMap roads of the Chengannur-Pamba area in Kerala (the Pamba river basin, the 2018 flood region): **16,822 junctions, 20,114 road segments (685 bridge segments), 109 villages, 166 hospitals, ~1,800 field reports.**
 
-> **Honesty box.** The flood is a *simulated* event on *real* map geometry: a road segment is flooded when it lies in a river-corridor buffer (150 m, bridges 260 m). The field reports are *generated* from that truth with realistic noise (rumours, stale reports, duplicated sources, 25 m GPS error on shared pins, ~20% of reports without a pin). This lets us measure against a known truth, which real disasters never give you. It is a decision-support prototype, not a certified emergency system.
+> **Honesty box.** The flood is a *simulated* event on *real* map geometry: a road segment is flooded when it lies in a river-corridor buffer around the Pamba, Achenkovil, Manimala and Varattar rivers (150 m, bridges 260 m). The field reports are *generated* from that truth with realistic noise (rumours, stale reports, duplicated sources, 25 m GPS error on shared pins, ~20% of reports without a pin). This lets us measure against a known truth, which real disasters never give you. It is a decision-support prototype, not a certified emergency system.
 
 ## What agents can do with it
 
@@ -33,7 +33,7 @@ Lifeline keeps the situation picture in one Relate graph on real OpenStreetMap r
 | Safe route for village X? | weighted route over the segment graph | "verify first" flags on rumoured segments |
 | Which ONE repair reconnects the most villages? | re-run reachability with each closed segment reopened | reconnected villages per repair |
 | Why is this road marked closed? | `Report -[:BY]-> Source` paths | every report, source kind, weight |
-| Anything about the Pamba bridge? | `FULLTEXT INDEX` + `SEARCH` over raw reports | matching reports + their segment status |
+| Anything reported about bridges near Chengannur? | `FULLTEXT INDEX` + `SEARCH` over raw reports | matching reports + their segment status |
 | Send team to village X | transactional `ActiveMission` with a uniqueness constraint | exactly one agent wins; the others are told "taken" |
 
 An agent drives all of this through **Relate's own MCP server** (`relate serve --mcp`) using the bundled skill [`skills/lifeline/SKILL.md`](skills/lifeline/SKILL.md). [`docs/agent-session.md`](docs/agent-session.md) shows a real session.
@@ -111,7 +111,7 @@ pip install -r requirements.txt            # relate-db (Python wheel, embedded),
 
 python -m lifeline tour                    # 60-second tour on the committed store
 open docs/map.html                         # the four views (or xdg-open)
-python -m pytest -q                        # 8 tests on a tiny hand-made graph
+python -m pytest -q                        # 12 tests on a tiny hand-made graph
 ```
 
 What the tour prints (from the committed `stores/demo.rl`): graph size, belief state (18,928 open / 751 rumour / 435 closed), the 6 villages with no passable route, the best single repair, the receipts behind a closure, and a route with "verify first" flags.
@@ -122,7 +122,7 @@ More:
 python -m lifeline route Chengannur        # JSON route + hospital + rumours to verify
 python -m lifeline repair                  # which ONE closed segment reconnects the most villages
 python -m lifeline why 611                 # why is segment 611 closed? every report + source
-python -m lifeline search "Pamba bridge"   # full-text search over raw field reports
+python -m lifeline search bridge Chengannur # full-text search over raw field reports
 python scripts/dispatch_race.py            # 8 agents x 3 villages over Relate's HTTP API (needs `relate` on PATH)
 python -m lifeline build                   # rebuild stores/demo.rl from data/ (seed 7, noise 0.5)
 ```

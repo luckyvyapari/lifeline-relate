@@ -77,3 +77,40 @@ def test_receipts_list_sources(tmp_path):
     intake.propose(db, [{"src": "police-1", "t": 1, "text": "bridge near Kara is cut off \U0001F4CD9.31500,76.60000"}])
     rc = belief.receipts(db, 1)
     assert rc[0]["kind"] == "police patrol" and rc[0]["closed"] is True
+
+
+def test_route_unknown_village_is_an_error_not_unreachable(tmp_path):
+    from lifeline import ask
+    db = tiny(tmp_path)
+    r = ask.route(db, "Karaa")
+    assert r["error"] == "unknown village" and "Kara" in r["did_you_mean"]
+
+
+def test_search_survives_empty_and_broken_queries(tmp_path):
+    from lifeline import ask
+    db = tiny(tmp_path)
+    intake.propose(db, [{"src": "police-1", "t": 1, "text": "bridge near Kara is cut off \U0001F4CD9.31500,76.60000"}])
+    assert ask.find_reports(db, "   ") == []
+    assert ask.find_reports(db, "bridge OR (Kara")[0]["segment"] == 1   # unbalanced operator -> plain words
+    assert ask.find_reports(db, "bridge Kara")[0]["status"] in ("rumor", "closed", "open")
+
+
+def test_open_update_does_not_close_and_reopen_by_official(tmp_path):
+    db = tiny(tmp_path)
+    intake.propose(db, [{"src": "ctrl-room", "t": 1, "text": "bridge near Kara is clear and passable \U0001F4CD9.31500,76.60000"}])
+    belief.update(db, propagate=False)
+    assert belief.status_map(db)[1] == "open"
+
+
+def test_propagation_lifts_rumour_next_to_closed_same_road(tmp_path):
+    db = tiny(tmp_path)
+    # closed Back Rd seg 2 (two sources), rumour on adjacent Back Rd seg 3 (one weak source)
+    intake.propose(db, [
+        {"src": "ctrl-room", "t": 1, "text": "Back Rd near Kara is under water \U0001F4CD9.30000,76.60500"},
+        {"src": "res-a", "t": 2, "text": "Back Rd near Kara is under water \U0001F4CD9.31000,76.60500"},
+    ])
+    belief.update(db, propagate=False)
+    st = belief.status_map(db)
+    assert st[2] == "closed" and st[3] == "rumor"
+    db.execute(belief.PROPAGATE)
+    assert belief.status_map(db)[3] == "closed"

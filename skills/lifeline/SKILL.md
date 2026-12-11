@@ -42,6 +42,6 @@ MATCH (s:Segment {status: 'rumor'}) RETURN s.id, s.name, s.wc ORDER BY s.wc DESC
 
 Search raw reports (full-text index):
 ```cypher
-MATCH (r:Report) SEARCH r IN (FULLTEXT INDEX report_text FOR 'Pamba bridge' LIMIT 5) SCORE AS score
+MATCH (r:Report) SEARCH r IN (FULLTEXT INDEX report_text FOR 'bridge Chengannur' LIMIT 5) SCORE AS score
 MATCH (r)-[:ABOUT]->(s:Segment) RETURN r.text, s.id, s.status, score ORDER BY score DESC
 ```

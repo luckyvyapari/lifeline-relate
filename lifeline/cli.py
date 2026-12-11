@@ -14,7 +14,7 @@ def main(argv=None):
     sp.add_parser("repair")
     w = sp.add_parser("why"); w.add_argument("segment", type=int)
     sp.add_parser("map", help="write docs/map.html")
-    q = sp.add_parser("search", help="full-text search over field reports"); q.add_argument("query")
+    q = sp.add_parser("search", help="full-text search over field reports"); q.add_argument("query", nargs="+")
     a = ap.parse_args(argv)
     if a.cmd == "build":
         j, e, pl, rv = evaluate.load_inputs()
@@ -30,7 +30,7 @@ def main(argv=None):
     if a.cmd == "map":
         print(viz.build())
         return
-    db = store.open_db("stores/demo.rl")
+    db = store.open_db("stores/demo.rl", read_only=True)
     g = plan.load(db)
     if a.cmd == "tour":
         tour(db, g)
@@ -39,11 +39,18 @@ def main(argv=None):
     elif a.cmd == "repair":
         print(json.dumps(ask.best_repair(db, g), indent=1, ensure_ascii=False))
     elif a.cmd == "why":
-        print(json.dumps(ask.why_closed(db, a.segment), indent=1, default=str))
+        info = ask.why_closed(db, a.segment)
+        if not info or info["status"] is None:
+            print(f"no segment with id {a.segment} (ids run 0..{len(g['segs']) - 1})")
+            return
+        print(json.dumps(info, indent=1, default=str))
         for rc in belief.receipts(db, a.segment):
             print(" -", rc)
     elif a.cmd == "search":
-        for r in ask.find_reports(db, a.query):
+        hits = ask.find_reports(db, " ".join(a.query))
+        if not hits:
+            print("no matching reports")
+        for r in hits:
             print(f"{r['score']:.2f}  [{r['status']}] seg {r['segment']}  ({r['source']})  {r['text']}")
 
 

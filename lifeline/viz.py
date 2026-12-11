@@ -7,7 +7,7 @@ HTML = open(__file__.replace("viz.py", "map_template.html")).read()
 
 def build(store_path="stores/demo.rl", out="docs/map.html", data="data"):
     from . import store
-    db = store.open_db(store_path)
+    db = store.open_db(store_path, read_only=True)
     j, e, pl, rv = evaluate.load_inputs(data)
     truth = scenario.flooded_edges(e, rv)
     g = plan.load(db)
