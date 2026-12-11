@@ -10,6 +10,10 @@ Built for the **Relate by Neo4j Hackathon** ("Context, connected"). One Relate f
 
 Open [`docs/map.html`](docs/map.html) in any browser (offline, no tiles) and switch between the four views of the same flood.
 
+## Demo video (1 min 53 s)
+
+[`docs/lifeline-demo.mp4`](docs/lifeline-demo.mp4): problem, graph model, judge tour, the three map views, held-out results, agent receipts and the dispatch race. Every number and screen in it comes from this repo (`video/make_video.py` regenerates it; the narration is the macOS system voice, no music, no third-party assets).
+
 ## Use case
 
 In a flood, phone networks fail and information arrives as fragments: a WhatsApp pin from a resident, a police patrol call, a news ticker, an official "bridge open again". Two failure modes cost lives:
@@ -163,6 +167,15 @@ relate -d stores/demo.rl --read-only "MATCH (s:Segment {status:'closed'}) RETURN
 - Relate holds the whole graph in memory and allows one writer per file. That fits a district (20k segments loads in under a second), not a country.
 - Weighted routing (Dijkstra) is done in Python over graph data pulled from Relate, because Relate's `shortestPath` is hop-count. Reachability, belief, geo-matching, search and the dispatch lock run inside Relate.
 - Population per village is not in OpenStreetMap for most places, so "villages reconnected" counts villages, not people.
+
+## Built with
+
+| Kind | What |
+|---|---|
+| Product capabilities | Relate 1.6.0: embedded single-file store, Cypher, `point()`/`point.distance()` + POINT INDEX, FULLTEXT INDEX + `SEARCH`, uniqueness constraint, transactions, MCP server (`read_cypher`/`write_cypher`), HTTP Query API, Python `relate-db` |
+| Third-party data | OpenStreetMap roads, villages, hospitals and rivers (ODbL) via a public Overpass mirror |
+| Third-party tools | Python 3, Pillow + ffmpeg + macOS `say` (video only), pytest |
+| AI tools | Claude Code (Claude Sonnet 5.5 / Opus 5.5) wrote the code, tests, evaluation harness, README and video script under the author's direction. No LLM or paid service is called at run time. |
 
 ## AI use and provenance
 
