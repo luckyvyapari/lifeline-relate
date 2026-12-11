@@ -1,6 +1,6 @@
 """Builds docs/lifeline-demo.mp4 from real outputs + screenshots in this repo.
 Pillow draws the scenes, a TTS voice narrates, ffmpeg assembles. No music, no third-party assets.
-Voice: Piper (open source neural TTS, MIT) when PIPER_PYTHON + PIPER_MODEL are set, e.g.
+Voice: Piper (open source neural TTS, GPL-3.0, used as an external tool) when PIPER_PYTHON + PIPER_MODEL are set, e.g.
   pip install piper-tts && python -m piper.download_voices en_US-joe-medium
   PIPER_PYTHON=/path/to/venv/bin/python PIPER_MODEL=/path/to/en_US-joe-medium python video/make_video.py
 otherwise the macOS `say` voice (Samantha). Run from repo root (needs ffmpeg, Pillow)."""

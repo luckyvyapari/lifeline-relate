@@ -174,7 +174,7 @@ relate -d stores/demo.rl --read-only "MATCH (s:Segment {status:'closed'}) RETURN
 |---|---|
 | Product capabilities | Relate 1.6.0: embedded single-file store, Cypher, `point()`/`point.distance()` + POINT INDEX, FULLTEXT INDEX + `SEARCH`, uniqueness constraint, transactions, MCP server (`read_cypher`/`write_cypher`), HTTP Query API, Python `relate-db` |
 | Third-party data | OpenStreetMap roads, villages, hospitals and rivers (ODbL) via a public Overpass mirror |
-| Third-party tools | Python 3, Pillow + ffmpeg + Piper TTS (MIT) with the CC0 `en_US-joe-medium` voice (video only), pytest |
+| Third-party tools | Python 3, Pillow + ffmpeg + Piper TTS (GPL-3.0, run as an offline tool to synthesise the narration; not part of this repo's code) with the CC0 `en_US-joe-medium` voice (video only), pytest |
 | AI tools | Claude Code (Claude Sonnet 5.5 / Opus 5.5) wrote the code, tests, evaluation harness, README and video script under the author's direction. No LLM or paid service is called at run time. |
 
 ## AI use and provenance
