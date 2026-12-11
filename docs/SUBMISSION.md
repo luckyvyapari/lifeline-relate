@@ -11,7 +11,7 @@ Hackathon: https://relate.devpost.com/ . **Deadline: Fri 11 Dec 2026, 6:00 PM PS
 | Repo topic `relate` | Added (plus `relate-neo4j-hackathon`) | Met |
 | Project title and description | Text below | Met |
 | Setup instructions a judge can run | README "Setup and run"; tested from a clean clone | Met |
-| Demo: video up to 2 min, or working demo link, plus screenshots | `docs/lifeline-demo.mp4` (1:53), `docs/img/*.jpg`, `docs/map.html` | Met after upload (see below) |
+| Demo: video up to 2 min, or working demo link, plus screenshots | `docs/lifeline-demo.mp4` (1:54), `docs/img/*.jpg`, `docs/map.html` | Met after upload (see below) |
 | Video accessible without login or payment | Upload to YouTube as Unlisted or Public, or Loom public | **Needs upload** |
 | Video is your own work (filming, editing, graphics), music/images used with permission | No music, no third-party assets; made by the author's directed AI tooling | See note |
 | Statement of Product capabilities, third-party tools, AI tools | README "Built with" | Met |
@@ -22,7 +22,7 @@ Hackathon: https://relate.devpost.com/ . **Deadline: Fri 11 Dec 2026, 6:00 PM PS
 | Disclose significant AI use | README "AI use and provenance" | Met |
 | Individual or team of 1 to 4 | Individual | Met |
 
-**Note on the video rule.** The rules say the video must be your own work. This video was produced by AI tooling at your direction and uses the macOS system voice. That is disclosed in the README. If you want to be safe, record your own 90-second screen-share over `docs/map.html` and `python -m lifeline tour` and upload that instead; the script in `video/make_video.py` shows the narration to read.
+**Note on the video rule.** The rules say the video must be your own work. This video was produced by AI tooling at your direction and uses a Piper synthetic voice (CC0 `en_US-joe-medium`). That is disclosed in the README. If you want to be safe, record your own 90-second screen-share over `docs/map.html` and `python -m lifeline tour` and upload that instead; the script in `video/make_video.py` shows the narration to read.
 
 ## How to submit (about 10 minutes)
 

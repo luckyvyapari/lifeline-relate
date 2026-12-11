@@ -3,3 +3,5 @@ Map data: (c) OpenStreetMap contributors, available under the Open Database Lice
 https://www.openstreetmap.org/copyright
 data/ is an extract of that database for the area 9.25-9.45N, 76.45-76.70E (queried via a public Overpass API mirror).
 Relate is (c) Neo4j, Inc., Apache License 2.0. https://github.com/relatedb/relate
+
+Demo video narration: Piper TTS (MIT, https://github.com/OHF-Voice/piper1-gpl is the maintained fork; voices at https://huggingface.co/rhasspy/piper-voices) with the en_US-joe-medium voice, dataset CC0 (OHF-Voice/voice-datasets).

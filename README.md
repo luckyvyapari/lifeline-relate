@@ -10,9 +10,9 @@ Built for the **Relate by Neo4j Hackathon** ("Context, connected"). One Relate f
 
 **Live map:** https://luckyvyapari.github.io/lifeline-relate/map.html (also [`docs/map.html`](docs/map.html), works offline, no tiles). Switch between the four views of the same flood.
 
-## Demo video (1 min 53 s)
+## Demo video (1 min 54 s)
 
-[`docs/lifeline-demo.mp4`](docs/lifeline-demo.mp4): problem, graph model, judge tour, the three map views, held-out results, agent receipts and the dispatch race. Every number and screen in it comes from this repo (`video/make_video.py` regenerates it; the narration is the macOS system voice, no music, no third-party assets).
+[`docs/lifeline-demo.mp4`](docs/lifeline-demo.mp4): problem, graph model, judge tour, the three map views, held-out results, agent receipts and the dispatch race. Every number and screen in it comes from this repo (`video/make_video.py` regenerates it; the narration is synthesised with Piper and the CC0 `en_US-joe-medium` voice, no music, no third-party images).
 
 ## Use case
 
@@ -174,7 +174,7 @@ relate -d stores/demo.rl --read-only "MATCH (s:Segment {status:'closed'}) RETURN
 |---|---|
 | Product capabilities | Relate 1.6.0: embedded single-file store, Cypher, `point()`/`point.distance()` + POINT INDEX, FULLTEXT INDEX + `SEARCH`, uniqueness constraint, transactions, MCP server (`read_cypher`/`write_cypher`), HTTP Query API, Python `relate-db` |
 | Third-party data | OpenStreetMap roads, villages, hospitals and rivers (ODbL) via a public Overpass mirror |
-| Third-party tools | Python 3, Pillow + ffmpeg + macOS `say` (video only), pytest |
+| Third-party tools | Python 3, Pillow + ffmpeg + Piper TTS (MIT) with the CC0 `en_US-joe-medium` voice (video only), pytest |
 | AI tools | Claude Code (Claude Sonnet 5.5 / Opus 5.5) wrote the code, tests, evaluation harness, README and video script under the author's direction. No LLM or paid service is called at run time. |
 
 ## AI use and provenance

@@ -1,6 +1,9 @@
 """Builds docs/lifeline-demo.mp4 from real outputs + screenshots in this repo.
-Pillow draws the scenes, macOS `say` (system voice) narrates, ffmpeg assembles. No music, no third-party assets.
-Run from repo root: python video/make_video.py   (needs macOS `say`, ffmpeg, Pillow)"""
+Pillow draws the scenes, a TTS voice narrates, ffmpeg assembles. No music, no third-party assets.
+Voice: Piper (open source neural TTS, MIT) when PIPER_PYTHON + PIPER_MODEL are set, e.g.
+  pip install piper-tts && python -m piper.download_voices en_US-joe-medium
+  PIPER_PYTHON=/path/to/venv/bin/python PIPER_MODEL=/path/to/en_US-joe-medium python video/make_video.py
+otherwise the macOS `say` voice (Samantha). Run from repo root (needs ffmpeg, Pillow)."""
 import os, subprocess, json
 from PIL import Image, ImageDraw, ImageFont
 
@@ -154,13 +157,24 @@ def s10():
     return im
 scenes.append((s10, "Lifeline uses Relate's geospatial queries, Cypher aggregation, transactions, constraints, full-text search, and MCP, all in one portable file. The flood and reports are simulated. Built with Claude Code. Code and README are on GitHub."))
 
+PIPER_PY, PIPER_MODEL = os.environ.get("PIPER_PYTHON"), os.environ.get("PIPER_MODEL")
+
+def speak(text, aiff):
+    if PIPER_PY and PIPER_MODEL:
+        wav = os.path.abspath(aiff.replace(".aiff", ".wav"))
+        subprocess.run([PIPER_PY, "-m", "piper", "-m", PIPER_MODEL, "-f", wav, "--length-scale", "0.9", "--sentence-silence", "0.35"],
+                       input=text.encode(), check=True, cwd=os.path.dirname(PIPER_MODEL) or ".")
+        return wav
+    subprocess.run(["say", "-v", "Samantha", "-r", "178", "-o", aiff, text], check=True)
+    return aiff
+
 clips = []
 total = 0.0
 for i, (fn, text) in enumerate(scenes):
     png, aiff, m4a, mp4 = (f"{B}/s{i}.png", f"{B}/s{i}.aiff", f"{B}/s{i}.m4a", f"{B}/s{i}.mp4")
     fn().save(png)
-    subprocess.run(["say", "-v", "Samantha", "-r", "178", "-o", aiff, text], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", aiff, "-ar", "44100", "-ac", "1", "-c:a", "aac", "-b:a", "128k", m4a], check=True)
+    src = speak(text, aiff)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "44100", "-ac", "1", "-c:a", "aac", "-b:a", "128k", m4a], check=True)
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", m4a]).decode()) + 0.7
     total += dur
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", png, "-i", m4a, "-t", f"{dur:.2f}",
